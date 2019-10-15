@@ -1,5 +1,4 @@
-Welcome to the Azure-Sentinel wiki!
-#
+## Welcome to the Azure-Sentinel wiki!
 
 * [Educational Resources](https://github.com/Azure/Azure-Sentinel/wiki/Educational-Resources)
 
