@@ -1,0 +1,12 @@
+|Type  | DataSource | logAnalytics Tablename | Schema Reference |
+|------|------------|------------------------|------------------|
+|Azure|Azure Active Directory| SigninEvents|[Audit Log Schema](https://docs.microsoft.com/en-us/graph/api/resources/signin?view=graph-rest-beta#properties) |
+|Azure|Azure Active Directory| AuditLogs |[Audit Log Schema](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/reference-azure-monitor-audit-log-schema#field-and-property-descriptions) |
+|Azure|Azure Active Directory| AzureActivity|[Audit Log Schema](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/activity-log-schema#property-descriptions) |
+|Azure|Office | OfficeActivity|[Common Schema](https://docs.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema#common-schema) <br>[ExchangeAdmin Schema](https://docs.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema#exchange-admin-schema) <br>[Exchange Mailbox Schema](https://docs.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema#exchange-mailbox-schema) <br>[ShairPoint Base Schema](https://docs.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema#sharepoint-base-schema) <br>[ShairPoint File Operation Schema](https://docs.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema#sharepoint-file-operations)|
+|Azure|Azure Keyvault| AzureDiagnostics|[Audit Log Schema](https://docs.microsoft.com/en-us/azure/azure-monitor/insights/azure-key-vault#azure-monitor-log-records) |
+|Host|Linux| Syslog |[Audit Log Schema](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/data-sources-syslog#syslog-record-properties) |
+|Network|IIS Logs| W3CIISLog |[Audit Log Schema](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/data-sources-iis-logs#iis-log-record-properties) |
+|Network| VMinsights | VMConnection|[Audit Log Schema](https://docs.microsoft.com/en-us/azure/azure-monitor/insights/vminsights-log-search#common-fields-and-conventions) |
+|Network|Wire Data Solution| WireData|[Audit Log Schema](https://docs.microsoft.com/en-us/azure/azure-monitor/insights/wire-data#output-data) |
+|Network|NSG Flow Logs| AzureNetworkAnalytics|[Audit Log Schema](https://docs.microsoft.com/en-us/azure/network-watcher/traffic-analytics-schema) |
