@@ -1,6 +1,18 @@
 ## Installing Logstash
 Follow the Official [Installing Logstash](https://www.elastic.co/guide/en/logstash/current/installing-logstash.html#installing-logstash) instructions.
+ - Install Java
+ ```bash
+ sudo apt-get install default-jre
+ ```
+ - Download and install the Public Signing Key
+ ```bash
+ wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+ ```
 
+- Run sudo apt-get update. You can install it with:
+```bash
+sudo apt-get update && sudo apt-get install logstash
+```
 ## Installing the Azure Log Analytics output plugin for Logstash
 Follow the installtion instructions from github for [logstash-output--azure_loganalytics](https://github.com/yokawasa/logstash-output-azure_loganalytics#installation)
 
@@ -11,7 +23,7 @@ bin/logstash-plugin install logstash-output-azure_loganalytics  (Newer versions 
 ```
 
 ## Configuration File Example
-Check the example configuration file. You can also find more configuration examples in the Azure Sentinel COmmunity github under parsers[https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/Logstash/]
+Check the example configuration file. You can also find more configuration examples in the Azure Sentinel Community github under [parsers](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/Logstash/)
 ```
 output {
     azure_loganalytics {
