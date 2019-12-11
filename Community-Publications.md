@@ -2,6 +2,9 @@ This page is collection of technical blogs, articles, and tutorials focussed on 
 
 |Year | Month | Type | Title | Author|
 |-----|-------|------|-------|-------|
+|2019|December|CheatSheet|[KQL Cheat Sheet v 0.1](https://github.com/marcusbakker/KQL/blob/master/kql_cheat_sheet_v01.pdf) | [Marcus Bakker](https://twitter.com/Bakk3rM)|
+|2019|December|blog|[Azure Sentinel: advanced multistage attack detection — real machine learning for the real world](https://medium.com/wortell/advanced-multistage-attack-detection-real-machine-learning-for-the-real-world-2d9548276ea1) | [Maarten Goet](https://twitter.com/maarten_goet)|
+|2019|October|Infographics| [Azure Sentinel Design](https://www.managedsentinel.com/wp-content/uploads/2019/11/azure_sentinel_design_v24.pdf)| [Adrian Grigorof](https://twitter.com/AdiGri)|
 |2019|October|blog|[Azure Sentinel: designing access and authorizations that meet the enterprise needs](https://medium.com/wortell/azure-sentinel-designing-access-and-authorizations-that-meet-the-enterprise-needs-501bfdafaa5f) | [Maarten Goet](https://twitter.com/maarten_goet)|
 |2019|September|blog|[Azure Sentinel: automating your Use Cases with PowerShell and the #AzSentinel module](https://medium.com/wortell/azure-sentinel-automating-your-use-cases-with-powershell-and-the-azsentinel-module-380606e601f5) | [Maarten Goet](https://twitter.com/maarten_goet)|
 |2019|September|Video|[Derbycon2019-Azure Sentinel A first look at Microsofts SIEM Solution](https://www.youtube.com/watch?v=hejkFDTdLRs) | Carl Hertz|
