@@ -2,6 +2,7 @@ This page is collection of tools and threat hunting queries or detections writte
 
 |Year | Month | Type | Language | Title | Author|
 |-----|-------|------|----------|-------|-------|
-|2019|September|Code Framework|PowerShell|[PowerShell module for Azure Sentinel](https://github.com/wortell/AZSentinel) | [Wortel Sec](https://security.wortell.nl/)|
+|2019|Dec|Scripts|PowerShell|[Collection of scripts to support Azure Sentinel operation](https://github.com/azsec/azure-sentinel-tools/tree/master/scripts) <br> Blog : [Extract all Azure Sentinel incidents](https://azsec.azurewebsites.net/2019/12/16/extract-all-azure-sentinel-incidents/) <br> [Connect Azure Security Center to Azure Sentinel programatically](https://azsec.azurewebsites.net/2019/12/14/connect-azure-security-center-to-azure-sentinel-programatically/)| [Thuan Nguyen](https://www.linkedin.com/in/thuansoldier/)|
+|2019|September|Code Framework|PowerShell|[PowerShell module for Azure Sentinel](https://github.com/wortell/AZSentinel) <br> Blog: [Azure Sentinel: automating your Use Cases with PowerShell and the #AzSentinel module](https://medium.com/wortell/azure-sentinel-automating-your-use-cases-with-powershell-and-the-azsentinel-module-380606e601f5)| [Wortel Sec](https://security.wortell.nl/)|
 |2019|August|Detection/Hunting Queries | KQL|[Repository of sentinel alerts and hunting queries leveraging sysmon and the MITRE ATT&CK framework](https://github.com/BlueTeamLabs/sentinel-attack) | [BlueTeamLabs](https://github.com/BlueTeamLabs)|
 |2019|August|Detection/Hunting Queries | KQL|[Repository of sentinel alerts and hunting queries leveraging sysmon and the MITRE ATT&CK framework](https://github.com/BlueTeamLabs/sentinel-attack) | [BlueTeamLabs](https://github.com/BlueTeamLabs)|
