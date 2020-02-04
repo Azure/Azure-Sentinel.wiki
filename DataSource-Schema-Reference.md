@@ -14,8 +14,10 @@
 |Network|NSG Flow Logs| AzureNetworkAnalytics|[Audit Log Schema](https://docs.microsoft.com/en-us/azure/network-watcher/traffic-analytics-schema) |
 
 ## 3rd Party Vendor DataSources
-The below list references to vendor documentation to their own Syslog or CEF mapping documentation of various supported log types. These contains either or both CEF Field mapping and Sample log for each log ategory type. We will make best effort to keep it fresh and updated, feel free to raise issues for broken links or additions to below list.
-<br>Also for Log Collection guidelines refer Grand List: [The Syslog and CEF source configuration grand list](https://techcommunity.microsoft.com/t5/azure-sentinel/azure-sentinel-syslog-cef-and-other-3rd-party-connectors-grand/ba-p/803891)
+The below list references to vendor documentation to their own Syslog or CEF mapping documentation of various supported log types.
+<br>These contain either or both CEF Field mapping and Sample log for each log category type. We will make best effort to keep it fresh and updated, feel free to raise issues for broken links or additions to below list.
+<br>
+<br> Log Collection guidelines refer Grand List: [The Syslog and CEF source configuration grand list](https://techcommunity.microsoft.com/t5/azure-sentinel/azure-sentinel-syslog-cef-and-other-3rd-party-connectors-grand/ba-p/803891)
 
 |Type  | Vendor | Product | logAnalytics Tablename | CEF Field Mapping Reference |
 |------|--------|--------|-------------------------|-----------------------------|
