@@ -1,0 +1,38 @@
+# Welcome Threat Hunters!
+### Join in the Azure Sentinel Community
+
+## What is the Azure Sentinel Community?
+[Azure Sentinel](https://docs.microsoft.com/azure/sentinel/overview) is a scalable, cloud-native, **security information event management (SIEM)** and **security orchestration automated response (SOAR)** solution. Azure Sentinel delivers intelligent security analytics and threat intelligence across the enterprise, providing a single solution for alert detection, threat visibility, proactive hunting, and threat response. 
+Azure Sentinel provides a platform for different data sources to come together. Different types of contributions like hunting, detection and investigation queries, automated workflows, visualizations, and much more can be built to use one or many of these data sources. These contributions enable relevant security insights for automated hunting, alerting, incident tracking, investigations and response experiences in Azure Sentinel.  
+Azure Sentinel Community provides a forum for the community members, aka, **Threat Hunters**, to join in and submit these contributions via GitHub Pull Requests or contribution ideas as GitHub Issues. These contributions can be just based on your idea of the value to enterprise your contribution provides or can be from the GitHub open issues list or even enhancements to existing contributions. Refer to the [Get Started](#Get-Started) section to start flowing in your submissions!
+
+## Get Started
+You can contribute any of the following to enhance Azure Sentinel end-to-end customer experiences. Mash up multiple Azure Sentinel data sources for enriched experiences.
+
+### What can you contribute and how can you create contributions?
+The table in this section outlines the following information for each contribution type to get started. 
+* Value the specific contribution provides in Azure Sentinel
+* Link to relevant product feature documentation that details the experience the contribution will enable 
+* Link to contribution guidance to help get you started on building out your contribution
+* Additional resources to assist you in developing and validating your contributions
+
+
+### Test your contribution
+Functionally validate whether your contribution works by trying it out in Azure Sentinel. The respective product documentation linked above will provide information on how your contribution can be consumed in Azure Sentinel. Besides this, at the time of submitting your Pull Request, automatic GitHub validations using [Azure Pipelines](https://docs.microsoft.com/azure/devops/pipelines/get-started/what-is-azure-pipelines?view=azure-devops) is enabled on this repository for basic syntactical checks of the contributions. Follow the [test guidance](https://aka.ms/sentinelgithubtestguidance) to add any additional tests needed to validate specific scenarios for your contributions as needed. 
+
+### Submit your contribution
+After you have developed and tested your contribution works as expected, follow the [general contribution guidelines for Azure Sentinel](https://aka.ms/sentinelgithubcontributionguidelines) to open a Pull Request to submit your contribution. We will review your submission prior to merging your PR within 7 days.  
+ 
+## Resources
+We value your feedback. Here are some channels to help surface your questions or feedback:
+1. General product specific Q&A – Join in the [Azure Sentinel Tech Community conversations](https://techcommunity.microsoft.com/t5/Azure-Sentinel/bd-p/AzureSentinel)
+1. Product specific feature requests – Upvote or post new on [Azure Sentinel feedback forums](https://feedback.azure.com/forums/920458-azure-sentinel)
+1. Report product or contribution bugs – File a GitHub Issue using [Bug template](https://github.com/Azure/Azure-Sentinel/issues/new?assignees=&labels=&template=bug_report.md&title=)
+1. General feedback on community and contribution process – File a GitHub Issue using [Feature Request template](https://github.com/Azure/Azure-Sentinel/issues/new?assignees=&labels=&template=feature_request.md&title=)
+
+We can connect on these Social Media channels as well:
+* [Tech Community Blogs](https://techcommunity.microsoft.com/t5/Azure-Sentinel/bg-p/AzureSentinelBlog)
+* [LinkedIn](https://www.linkedin.com/feed/hashtag/azuresentinel/)
+* [Medium](https://medium.com/search?q=Azure%20Sentinel)
+* [Twitter](https://twitter.com/hashtag/AzureSentinel)
+
