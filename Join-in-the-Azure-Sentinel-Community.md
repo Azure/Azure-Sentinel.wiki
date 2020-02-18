@@ -1,4 +1,5 @@
-## Welcome to the Azure-Sentinel wiki!
+# Welcome Threat Hunters!
+
 
 * [Educational Resources](https://github.com/Azure/Azure-Sentinel/wiki/Educational-Resources)
 
