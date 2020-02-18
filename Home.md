@@ -19,6 +19,10 @@ The table in this section outlines the following information for each contributi
 | **Contribution**   | **Enables…** | **Get Started Links** | **Additional Resources** |
 |:--------------------|:-------------|:----------------------|:-------------------------|
 | Playbook | setting up automated procedures while responding to threads  | [Product Documentation](https://docs.microsoft.com/azure/sentinel/tutorial-respond-threats-playbook)  [Contribution Guidance](https://aka.ms/sentinelgithubplaybooks) | [Create Azure Logic Apps playbooks](https://docs.microsoft.com/azure/logic-apps/quickstart-create-first-logic-app-workflow)  |
+| Workbook | data insights and monitoring with visualizations  | [Product Documentation](https://docs.microsoft.com/azure/sentinel/tutorial-monitor-your-data)  [Contribution Guidance](https://aka.ms/sentinelgithubworkbooks) | [Create Azure Logic Apps playbooks](https://docs.microsoft.com/azure/logic-apps/quickstart-create-first-logic-app-workflow)  |
+| Playbook | setting up automated procedures while responding to threads  | [Product Documentation](https://docs.microsoft.com/azure/sentinel/tutorial-respond-threats-playbook)  [Contribution Guidance](https://aka.ms/sentinelgithubplaybooks) | [Create Azure Logic Apps playbooks](https://docs.microsoft.com/azure/logic-apps/quickstart-create-first-logic-app-workflow)  |
+| Playbook | setting up automated procedures while responding to threads  | [Product Documentation](https://docs.microsoft.com/azure/sentinel/tutorial-respond-threats-playbook)  [Contribution Guidance](https://aka.ms/sentinelgithubplaybooks) | [Create Azure Logic Apps playbooks](https://docs.microsoft.com/azure/logic-apps/quickstart-create-first-logic-app-workflow)  |
+| Playbook | setting up automated procedures while responding to threads  | [Product Documentation](https://docs.microsoft.com/azure/sentinel/tutorial-respond-threats-playbook)  [Contribution Guidance](https://aka.ms/sentinelgithubplaybooks) | [Create Azure Logic Apps playbooks](https://docs.microsoft.com/azure/logic-apps/quickstart-create-first-logic-app-workflow)  |
 
 
 ### Test your contribution
