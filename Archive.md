@@ -1,4 +1,4 @@
-###Main page
+### Main page
 ## Welcome to the Azure-Sentinel wiki!
 
 * [Educational Resources](https://github.com/Azure/Azure-Sentinel/wiki/Educational-Resources)
@@ -12,7 +12,7 @@
 Let us know of other topics you would like covered via the Issues section.
 
 
-###Sidebar
+### Sidebar
 
 [[Home]]
 
