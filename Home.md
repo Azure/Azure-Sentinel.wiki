@@ -16,6 +16,10 @@ The table in this section outlines the following information for each contributi
 * Link to contribution guidance to help get you started on building out your contribution
 * Additional resources to assist you in developing and validating your contributions
 
+| **Contribution **   | **Enables…** | **Get Started Links** | **Additional Resources** |
+|:--------------------|:-------------|:----------------------|:-------------------------|
+| Playbook | setting up automated procedures while responding to threads  | [Product Documentation](https://docs.microsoft.com/azure/sentinel/tutorial-respond-threats-playbook) | [Contribution Guidance](https://aka.ms/sentinelgithubplaybooks) | [Create Azure Logic Apps playbooks ](https://docs.microsoft.com/azure/logic-apps/quickstart-create-first-logic-app-workflow)  |
+
 
 ### Test your contribution
 Functionally validate whether your contribution works by trying it out in Azure Sentinel. The respective product documentation linked above will provide information on how your contribution can be consumed in Azure Sentinel. Besides this, at the time of submitting your Pull Request, automatic GitHub validations using [Azure Pipelines](https://docs.microsoft.com/azure/devops/pipelines/get-started/what-is-azure-pipelines?view=azure-devops) is enabled on this repository for basic syntactical checks of the contributions. Follow the [test guidance](https://aka.ms/sentinelgithubtestguidance) to add any additional tests needed to validate specific scenarios for your contributions as needed. 
