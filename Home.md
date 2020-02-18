@@ -16,9 +16,9 @@ The table in this section outlines the following information for each contributi
 * Link to contribution guidance to help get you started on building out your contribution
 * Additional resources to assist you in developing and validating your contributions
 
-| **Contribution **   | **Enables…** | **Get Started Links** | **Additional Resources** |
+| **Contribution**   | **Enables…** | **Get Started Links** | **Additional Resources** |
 |:--------------------|:-------------|:----------------------|:-------------------------|
-| Playbook | setting up automated procedures while responding to threads  | [Product Documentation](https://docs.microsoft.com/azure/sentinel/tutorial-respond-threats-playbook) | [Contribution Guidance](https://aka.ms/sentinelgithubplaybooks) | [Create Azure Logic Apps playbooks ](https://docs.microsoft.com/azure/logic-apps/quickstart-create-first-logic-app-workflow)  |
+| Playbook | setting up automated procedures while responding to threads  | [Product Documentation](https://docs.microsoft.com/azure/sentinel/tutorial-respond-threats-playbook)  [Contribution Guidance](https://aka.ms/sentinelgithubplaybooks) | [Create Azure Logic Apps playbooks](https://docs.microsoft.com/azure/logic-apps/quickstart-create-first-logic-app-workflow)  |
 
 
 ### Test your contribution
