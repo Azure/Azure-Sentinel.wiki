@@ -1,6 +1,6 @@
 [[Home]]
 
-Get Started on Contributions
+Get Started  
 * [[Develop |Home#what-can-you-contribute-and-how-can-you-create-contributions]]
 * [[Test |Home#test-your-contribution]]
 * [[Submit |Home#submit-your-contribution]]
