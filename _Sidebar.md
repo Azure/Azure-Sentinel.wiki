@@ -1,20 +1,18 @@
 [[Home]]
 
-Getting Started
-* [[Contribution Guidelines|Contribute-to-Sentinel-GitHub-Community-of-Queries]]
-* [[Educational-Resources]]
-* [[DataSource-Schema-Reference]]
+Get Started on Contributions
+* [[Develop |Home#what-can-you-contribute-and-how-can-you-create-contributions]]
+* [[Test |Home#test-your-contribution]]
+* [[Submit |Home#submit-your-contribution]]
 
-KQL References
-* [[Query Style Guide|Query-Style-Guide]]
-* [[Tips and Tricks|Gotcha's-when-building-queries]]
+[[Resources|Home#resources]]
 
-Development
+Data Collection
 * Ingest Custom Logs via REST API
     * [[PowerShell|Ingest-Custom-Logs-PowerShell]]
     * [[Python|Ingest-Custom-Logs-Python]]
     * [[LogStash|Ingest-Custom-Logs-LogStash]]
 
-Community
+Other Contributions
 * [[Publications|Community-Publications]]
 * [[Tools and Detection Resources|Community-Tools-and-Detection-Resources]]
