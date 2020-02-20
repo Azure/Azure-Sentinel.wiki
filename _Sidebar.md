@@ -7,6 +7,11 @@
 
 ### **[[Rewards Program|Home#rewards-program]]**
 
+### **[[Meet the Threat Hunters|Page-of-Fame]]**
+* [[GitHub Contributions|Community-GitHub-Contributions]]
+* [[Publications|Community-Publications]]
+* [[Tools and Detection Resources|Community-Tools-and-Detection-Resources]]
+
 ### **[[Resources|Home#resources]]**
 
 ### **Data Collection**
@@ -14,7 +19,3 @@
     * [[PowerShell|Ingest-Custom-Logs-PowerShell]]
     * [[Python|Ingest-Custom-Logs-Python]]
     * [[LogStash|Ingest-Custom-Logs-LogStash]]
-
-### **Other Contributions**
-* [[Publications|Community-Publications]]
-* [[Tools and Detection Resources|Community-Tools-and-Detection-Resources]]
