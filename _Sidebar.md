@@ -1,20 +1,20 @@
-## [[Home]]
+### [[Home]]
 
-## **Get Started**  
+### **Get Started**  
 * [[Develop |Home#what-can-you-contribute-and-how-can-you-create-contributions]]
 * [[Test |Home#test-your-contribution]]
 * [[Submit |Home#submit-your-contribution]]
 
-## **[[Rewards Program|Home#rewards-program]]**
+### **[[Rewards Program|Home#rewards-program]]**
 
-## **[[Resources|Home#resources]]**
+### **[[Resources|Home#resources]]**
 
-## **Data Collection**
+### **Data Collection**
 * Ingest Custom Logs via REST API
     * [[PowerShell|Ingest-Custom-Logs-PowerShell]]
     * [[Python|Ingest-Custom-Logs-Python]]
     * [[LogStash|Ingest-Custom-Logs-LogStash]]
 
-## **Other Contributions**
+### **Other Contributions**
 * [[Publications|Community-Publications]]
 * [[Tools and Detection Resources|Community-Tools-and-Detection-Resources]]
