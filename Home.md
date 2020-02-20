@@ -42,7 +42,7 @@ We are announcing a special program for our Threat Hunters community, featuring:
       * **Develop** and **test** the contribution per the requirements specified for that item
       * **Submit** the contribution per the [Azure Sentinel contribution guidelines](https://aka.ms/sentinelgithubcontributionguidelines) as a GitHub Pull Request. 
       * **Remember** to associate the GitHub Issue to the GitHub Pull Request of the submission to be eligible for Rewards. 
-   * To provide you visibility on specific Wish list items we will label these items as follows:
+   * To provide you visibility on specific Wish list items we will label these items as follows. You can choose to [subscribe to specific issues](https://help.github.com/en/github/receiving-notifications-about-activity-on-github/subscribing-to-and-unsubscribing-from-notifications) to be updated on changes to these wish list items.
       * "**Reward:Submissions Received**" to indicate that the Wish list item has at least one submission received
       * "**Reward:Review in Progress**" to indicate we are reviewing submissions
       * "**Reward:Wish List Item Delivered**" to indicate the first eligible contribution has been identified and item is removed from the [wish list](https://aka.ms/sentinelrewardswishlist)
