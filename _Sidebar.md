@@ -7,7 +7,7 @@
 
 ### **[[Rewards Program|Home#rewards-program]]**
 
-### **[[From our Threat Hunters|Page-of-Fame]]**
+### **[[From our Threat Hunters|Recognizing-Threat-Hunters]]**
 * [[GitHub Contributions|Community-GitHub-Contributions]]
 * [[Publications|Community-Publications]]
 * [[Tools and Detection Resources|Community-Tools-and-Detection-Resources]]
