@@ -13,9 +13,3 @@
 * [[Tools and Detection Resources|Community-Tools-and-Detection-Resources]]
 
 ### **[[Resources|Home#resources]]**
-
-### **Data Collection**
-* Ingest Custom Logs via REST API
-    * [[PowerShell|Ingest-Custom-Logs-PowerShell]]
-    * [[Python|Ingest-Custom-Logs-Python]]
-    * [[LogStash|Ingest-Custom-Logs-LogStash]]
