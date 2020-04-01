@@ -1,4 +1,4 @@
-This page is collection of technical blogs, articles, and tutorials focussed on Threat hunting and detection published by Azure Sentinel community. If you`ve written about Azure Sentinel and missing in the below list, please let us know. The list is chronological order with most recent publication appearing top of the list.
+This page is collection of technical blogs, articles, and tutorials focused on Threat hunting and detection published by Azure Sentinel community. If you`ve written about Azure Sentinel and missing in the below list, please let us know. The list is chronological order with most recent publication appearing top of the list.
 
 |Year | Month | Type | Title | Author|
 |-----|-------|------|-------|-------|
