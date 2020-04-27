@@ -54,8 +54,9 @@ We are announcing a special program for our Threat Hunters community, featuring:
 We value your feedback. Here are some channels to help surface your questions or feedback:
 1. General product specific Q&A – Join in the [Azure Sentinel Tech Community conversations](https://techcommunity.microsoft.com/t5/Azure-Sentinel/bd-p/AzureSentinel)
 1. Product specific feature requests – Upvote or post new on [Azure Sentinel user voice](https://feedback.azure.com/forums/920458-azure-sentinel)
-1. Report product or contribution bugs – File a GitHub Issue using [Bug template](https://github.com/Azure/Azure-Sentinel/issues/new?assignees=&labels=&template=bug_report.md&title=)
-1. General feedback on community and contribution process – File a GitHub Issue using [Feature Request template](https://github.com/Azure/Azure-Sentinel/issues/new?assignees=&labels=&template=feature_request.md&title=)
+1. Product specific bugs - File an [Azure Sentinel support ticket](https://azure.microsoft.com/support/options/) 
+1. Report content you'd like to see in this repo or bugs for content in this repo / contribution bugs – File a GitHub Issue using [Bug template](https://github.com/Azure/Azure-Sentinel/issues/new?assignees=&labels=&template=bug_report.md&title=)
+1. General feedback on community, content and contribution process – File a GitHub Issue using [Feature Request template](https://github.com/Azure/Azure-Sentinel/issues/new?assignees=&labels=&template=feature_request.md&title=)
 
 We can connect on these Social Media channels as well:
 * [Tech Community Blogs](https://techcommunity.microsoft.com/t5/Azure-Sentinel/bg-p/AzureSentinelBlog)
