@@ -32,24 +32,6 @@ Functionally validate whether your contribution works by trying it out in Azure 
 ### Submit your contribution
 After you have developed and tested your contribution works as expected, follow the [general contribution guidelines for Azure Sentinel](https://aka.ms/sentinelgithubcontributionguidelines) to open a Pull Request to submit your contribution. We will review your submission prior to merging your PR within 7 days.  
 
-## Rewards Program
-We are announcing a special program for our Threat Hunters community, featuring:
-* Rewards from $250 up to $1000 for a [variety of contributions](https://aka.ms/sentinelrewardswishlist). The first submission that meets the requirements gets the reward. Rewards are subject to [Microsoft terms and conditions](https://aka.ms/sentinelrewardsterms). 
-   * We will publish a [wish list of contributions](https://aka.ms/sentinelrewardswishlist) (wish list) with requirements on a periodic basis with associated Rewards for each of these items ranging from $250 to $1000.   
-   * Each item on the wish list will be on the Azure Sentinel GitHub repository as GitHub Issue and labelled as "Reward Wish List Item" with the associated Reward amount for that contribution, for example, "Reward:$500".
-   * Follow these steps to start your contributions.
-      * **Choose** any item from the wish list 
-      * **Develop** and **test** the contribution per the requirements specified for that item
-      * **Submit** the contribution per the [Azure Sentinel contribution guidelines](https://aka.ms/sentinelgithubcontributionguidelines) as a GitHub Pull Request. 
-      * **Remember** to associate the GitHub Issue to the GitHub Pull Request of the submission to be eligible for Rewards. 
-   * To provide you visibility on specific Wish list items we will label these items as follows. You can choose to [subscribe to specific issues](https://help.github.com/en/github/receiving-notifications-about-activity-on-github/subscribing-to-and-unsubscribing-from-notifications) to be updated on changes to these wish list items.
-      * "**Reward:Submissions Received**" to indicate that the Wish list item has at least one submission received
-      * "**Reward:Review in Progress**" to indicate we are reviewing submissions
-      * "**Reward:Wish List Item Delivered**" to indicate the first eligible contribution has been identified and item is removed from the [wish list](https://aka.ms/sentinelrewardswishlist)
-   * Feel free to contribute your idea to the wish list by filing a [GitHub Feature Request template](https://github.com/Azure/Azure-Sentinel/issues/new?assignees=&labels=&template=feature_request.md&title=)
-* Recognition of top community contributors on [GitHub](https://aka.ms/sentinelpageoffame), in blog posts, and Tweets.
-
-
 ## Resources
 We value your feedback. Here are some channels to help surface your questions or feedback:
 1. General product specific Q&A – Join in the [Azure Sentinel Tech Community conversations](https://techcommunity.microsoft.com/t5/Azure-Sentinel/bd-p/AzureSentinel)
