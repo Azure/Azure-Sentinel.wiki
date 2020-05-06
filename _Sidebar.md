@@ -5,8 +5,6 @@
 * [[Test |Home#test-your-contribution]]
 * [[Submit |Home#submit-your-contribution]]
 
-### **[[Rewards Program|Home#rewards-program]]**
-
 ### **[[From our Threat Hunters|Recognizing-Threat-Hunters]]**
 * [[GitHub Contributions|Community-GitHub-Contributions]]
 * [[Publications|Community-Publications]]
