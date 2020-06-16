@@ -161,7 +161,7 @@ One or more from the list of Data Types in your workspace.  GitHub contains a ge
     </tbody>
 </table>
 
-Table below has the build in connectorId and dataTypes mappings for the UX:
+Table below has the built in connectorId and dataTypes mappings for the UX:
 
 <table class="tg">
 <thead>
