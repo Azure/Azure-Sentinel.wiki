@@ -4,8 +4,8 @@ This document aims to create a uniform style for Sentinel content provided to an
 # Detections and Hunting Queries
 ## Format
 File format is [YAML](https://yaml.org/start.html) and should be validated with any YAML syntax validator, there are many online.
-  
-## Name
+
+## id
 <table>
     </thead>
     <tbody>
@@ -15,7 +15,21 @@ File format is [YAML](https://yaml.org/start.html) and should be validated with 
     </tbody>
 </table>
 
-A short description of the detection.  This should include what the detection is about without reading the full description. 
+This is a standard GUID. You can generate from just about any development tool or from PowerShell via the [New-GUID cmdlet](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/new-guid?view=powershell-6).
+* Must NOT collide with other GUIDs.
+* Be cautious when reusing files. 
+  
+## name
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Required for Detections and Hunting Queries</td>
+        </tr>
+    </tbody>
+</table>
+
+A short name of the detection in the form of a label.  This should include what the detection is about without reading the full description. 
 * It should be clear which entities are performing the suspicious activities on which datatype.
 * Use **Sentence** case capitalization
 * Do **NOT** end with a period
@@ -47,7 +61,7 @@ A short description of the detection.  This should include what the detection is
     </tbody>
 </table>
 
-## Description
+## description
 <table>
     </thead>
     <tbody>
@@ -77,7 +91,7 @@ Details the purpose of the query and any references such as EventID explanations
     </tbody>
 </table>
 
-## Severity
+## severity
 <table>
     </thead>
     <tbody>
@@ -92,7 +106,9 @@ Indicates the confidence level of the detections
 * Medium – These are generally quiet but may require some additional investigation to verify the impact of the attack.
 * High – These are high confidence, rare detections that are generally guaranteed to indicate compromise or a high level impact of an attack.
 
-## ID
+## requiredDataConnectors
+
+## connectorId
 <table>
     </thead>
     <tbody>
@@ -102,35 +118,219 @@ Indicates the confidence level of the detections
     </tbody>
 </table>
 
-This is a standard GUID. You can generate from just about any development tool or from PowerShell via the [New-GUID cmdlet](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/new-guid?view=powershell-6).
-* Must NOT collide with other GUIDs.
-* Be cautious when reusing files. 
-
-## DataConnector
-<table>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Not Required (Microsoft will add as needed)</td>
-        </tr>
-    </tbody>
-</table>
-
 One or more from the list of [Data Connectors](https://docs.microsoft.com/en-us/azure/sentinel/connect-data-sources).
+connectorId: values are not exact matches to the list in the URL above. See reference below dataTypes section for connectorId and dataTypes mapping.
 
-## DataType
+## dataTypes
 <table>
     </thead>
     <tbody>
         <tr>
-            <td>Not Required (Microsoft will add as needed)</td>
+            <td>Required for Detections and Hunting Queries</td>
         </tr>
     </tbody>
 </table>
 
 One or more from the list of Data Types in your workspace.  GitHub contains a general list based on [folder structure](https://github.com/Azure/Azure-Sentinel/tree/master/Detections).
 
-## QueryPeriod
+**Note:** For partners that create Data Connectors, the connectorId maps to the id value in your JSON.  From the [template](https://github.com/Azure/Azure-Sentinel/blob/master/DataConnectors/Templates/Connector_CEF_template.json) -
+
+**connectorId is based on the "id"**
+
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>"id": "ProviderNameApplianceName"</td>
+        </tr>
+    </tbody>
+</table>
+
+**dataTypes is based on the dataTypes section**
+
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>    "dataTypes": [
+        {
+            "name": "CommonSecurityLog (DATATYPE_NAME)",
+            "lastDataReceivedQuery": "\nCommonSecurityLog\n| where DeviceVendor == \"PROVIDER NAME\"\n
+}</td>
+        </tr>
+    </tbody>
+</table>
+
+Table below has the build in connectorId and dataTypes mappings for the UX:
+
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-0pky">connectorId</th>
+    <th class="tg-0pky">dataType</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0pky">AWS</td>
+    <td class="tg-0pky">AWSCloudTrail</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">AzureActiveDirectory</td>
+    <td class="tg-0pky">SigninLogs | AuditLogs</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">AzureActiveDirectoryIdentityProtection</td>
+    <td class="tg-0pky">SecurityAlert (IPC)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">AzureActivity</td>
+    <td class="tg-0pky">AzureActivity</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">AzureAdvancedThreatProtection</td>
+    <td class="tg-0pky">SecurityAlert (AATP)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">AzureInformationProtection</td>
+    <td class="tg-0pky">InformationProtectionLogs_CL | SecurityAlert (AIP)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">AzureMonitor(IIS)</td>
+    <td class="tg-0pky">W3CIISLog</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">AzureMonitor(VMInsights)</td>
+    <td class="tg-0pky">VMConnection</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">AzureMonitor(WireData)</td>
+    <td class="tg-0pky">WireData</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">AzureSecurityCenter</td>
+    <td class="tg-0pky">SecurityAlert (ASC)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">IoT</td>
+    <td class="tg-0pky">SecurityAlert (ASC for IoT)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">BarracudaCloudFirewall</td>
+    <td class="tg-0pky">Syslog(Barracuda)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Barracuda</td>
+    <td class="tg-0pky">CommonSecurityLog (Barracuda) | Barracuda_CL</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">CheckPoint</td>
+    <td class="tg-0pky">CommonSecurityLog (CheckPoint)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">CiscoASA</td>
+    <td class="tg-0pky">CommonSecurityLog (Cisco)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Citrix</td>
+    <td class="tg-0pky">CitrixAnalytics_SAlerts_CL</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">CEF</td>
+    <td class="tg-0pky">CommonSecurityLog</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">CyberArk</td>
+    <td class="tg-0pky">CyberArk</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">DNS</td>
+    <td class="tg-0pky">DnsEvents | DnsInventory</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">ExtraHopNetworks</td>
+    <td class="tg-0pky">CommonSecurityLog (‘ExtraHop’)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">F5BigIp</td>
+    <td class="tg-0pky">F5Telemetry_LTM_CL | F5Telemetry_system_CL | F5Telemetry_ASM_CL</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">F5</td>
+    <td class="tg-0pky">CommonSecurityLog (F5)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Fortinet</td>
+    <td class="tg-0pky">CommonSecurityLog (Fortinet)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">MicrosoftCloudAppSecurity</td>
+    <td class="tg-0pky">SecurityAlert (MCAS) | McasShadowItReporting</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">MicrosoftDefenderAdvancedThreatProtection</td>
+    <td class="tg-0pky">SecurityAlert (MDATP)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">WAF</td>
+    <td class="tg-0pky">AzureDiagnostics (Application Gateways)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Office365</td>
+    <td class="tg-0pky">OfficeActivity (SharePoint) | OfficeActivity (Exchange)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">OfficeATP</td>
+    <td class="tg-0pky">SecurityAlert (Office 365 Security &amp; Compliance)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">OneIdentity</td>
+    <td class="tg-0pky">CommonSecurityLog (OneIdentity)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">PaloAltoNetworks</td>
+    <td class="tg-0pky">CommonSecurityLog (PaloAlto)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">SecurityEvents</td>
+    <td class="tg-0pky">SecurityEvents</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Symantec</td>
+    <td class="tg-0pky">SymantecICDx_CL</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Syslog</td>
+    <td class="tg-0pky">Syslog</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">ThreatIntelligenceTaxii</td>
+    <td class="tg-0pky">ThreatIntelligenceIndicator</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">ThreatIntelligence</td>
+    <td class="tg-0pky">ThreatIntelligenceIndicator</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">TrendMicro</td>
+    <td class="tg-0pky">CommonSecurityLog (TrendMicroDeepSecurity)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">WindowsEventForwarding</td>
+    <td class="tg-0pky">WindowsEvent</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">WindowsFireWall</td>
+    <td class="tg-0pky">WindowsFirewall</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Zscaler</td>
+    <td class="tg-0pky">CommonSecurityLog (Zscaler)</td>
+  </tr>
+</tbody>
+</table>
+
+## queryPeriod
 <table>
     </thead>
     <tbody>
@@ -145,7 +345,7 @@ The time frame that the query will run across, such as the last 3 days.
 * Any learning or reference period **MUST** be included within this time. 
 * Maximal Value Supported (technical limitation): **14d**
 
-## QueryFrequency
+## queryFrequency
 <table>
     </thead>
     <tbody>
@@ -159,7 +359,7 @@ How often the query runs against the data.
 * Expressed in [Kusto Query Language](https://docs.microsoft.com/en-us/azure/kusto/query/index) (KQL) [TimeSpan](https://docs.microsoft.com/en-us/azure/kusto/query/scalar-data-types/timespan) Format
 * If the QueryPeriod is greater than or equal to 2 days (2d), the QueryFrequncy value **MUST NOT** be less than 1 hour (1h)
 
-## AlertTriggerOperator
+## triggerOperator
 <table>
     </thead>
     <tbody>
@@ -176,7 +376,7 @@ Supported values:
 * lt – Less Than
 * eq – Equal To
 
-## AlertTriggerThreshold
+## triggerThreshold
 <table>
     </thead>
     <tbody>
@@ -193,7 +393,7 @@ Supported Values:
 
 If the AlertTriggerOperator is set to Greater Than and the AlertTriggerThreshold is set to 1, then the alert will only trigger if there is more than 1 of these alerts.
 
-## Tactics
+## tactics
 <table>
     </thead>
     <tbody>
@@ -207,7 +407,7 @@ Relevant [MITRE Tactics](https://attack.mitre.org/tactics/enterprise/)
 * The name MUST NOT have any spaces
 * Example – InitialAccess or LateralMovement
 
-## RelevantTechniques
+## relevantTechniques
 <table>
     </thead>
     <tbody>
@@ -221,7 +421,7 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
 * **MUST** match MITRE Tactics
 * Example: T1100 or T1120
 
-## Query
+## query
 <table>
     </thead>
     <tbody>
