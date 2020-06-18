@@ -135,7 +135,7 @@ One or more from the list of Data Types in your workspace.  GitHub contains a ge
 
 **Note:** For partners that create Data Connectors, the connectorId maps to the id value in your JSON.  From the [template](https://github.com/Azure/Azure-Sentinel/blob/master/DataConnectors/Templates/Connector_CEF_template.json) -
 
-**connectorId is based on the "id"**
+**connectorId is based on the "id" in the JSON**
 
 <table>
     </thead>
@@ -146,7 +146,7 @@ One or more from the list of Data Types in your workspace.  GitHub contains a ge
     </tbody>
 </table>
 
-**dataTypes is based on the dataTypes section**
+**dataTypes value is based on "name" in the dataTypes section of the JSON**
 
 <table>
     </thead>
