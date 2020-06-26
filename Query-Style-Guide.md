@@ -432,6 +432,7 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
 </table>
 
 [Kusto Query Language](https://docs.microsoft.com/en-us/azure/kusto/query/index) (KQL)
+* If you are submitting a query for a datatype that does not have a folder in the Detections folder or Hunting Queries folder, be sure to name the sub-folder that will contain the YAML files the name of the table being queried.
 * Define the human readable names for explicit constants: 
     * let FailedLoginEventID = 4625; 
     * let countThreshold = 6;
