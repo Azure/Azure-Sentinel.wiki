@@ -442,6 +442,8 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
     * // Removing noisy processes for an environment, adjust as needed
 * At least return every available entity field for mapping. See **Entity Mapping** below.
 * Sanitize the returned table so that it provides only the necessary properties to investigate further
+* Must include a time bounded filter such as | where TimeGenerated >= ago(1d)
+    * Not recommended to go over 14 days as performance can be impacted.
 
 ## Entity Mapping
 <table>
