@@ -445,6 +445,9 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
 * Must include a time bounded filter such as | where TimeGenerated >= ago(1d)
     * Recommend not using timeframes lower than 1d unless for a very specific reason
     * Not recommended to go over 14 days as performance can be impacted.
+* Summarize when needed, if you do be sure to include the time field (usually TimeGenerated) as it is needed in the Entity part.
+    * Bring thru both the min() and max() like so - | summarize StartTime = max(TimeGenerated), EndTime = min(TimeGenerated)
+    * Use only StartTime and EndTime, do **NOT** assign the fields the names StartTimeUtc or EndTimeUtc as this can conflict with UX preferences by users
 
 ## Entity Mapping
 <table>
@@ -475,7 +478,10 @@ At the end of your query, use the following syntax to map the entities for easy 
     </thead>
     <tbody>
         <tr>
-            <td>| extend timestamp = TimeGenerated, HostCustomEntity = Computer, AccountCustomEntity = UserPrincipalName, IPCustomEntity = RemoteIP</td>
+            <td>For non-Summarized - | extend timestamp = TimeGenerated, HostCustomEntity = Computer, AccountCustomEntity = UserPrincipalName, IPCustomEntity = RemoteIP</td>
+        </tr>
+        <tr>
+            <td>For summarized - | extend timestamp = StartTime, HostCustomEntity = Computer, AccountCustomEntity = UserPrincipalName, IPCustomEntity = RemoteIP</td>
         </tr>
     </tbody>
 </table>
