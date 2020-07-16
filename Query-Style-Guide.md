@@ -398,7 +398,7 @@ If the AlertTriggerOperator is set to Greater Than and the AlertTriggerThreshold
     </thead>
     <tbody>
         <tr>
-            <td>Required for Detections only</td>
+            <td>Required for Detections and Hunting Queries</td>
         </tr>
     </tbody>
 </table>
@@ -412,7 +412,7 @@ Relevant [MITRE Tactics](https://attack.mitre.org/tactics/enterprise/)
     </thead>
     <tbody>
         <tr>
-            <td>Recommended for Detections only</td>
+            <td>Recommended for Detections and Hunting Queries</td>
         </tr>
     </tbody>
 </table>
