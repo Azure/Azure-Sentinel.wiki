@@ -1,5 +1,8 @@
 ### [[Home]]
 
+###  **[Threat Hunters Leaderboard](https://aka.ms/sentinelgithubleaderboard)**
+* [[Start earning scores and badges  | Home#threat-hunters-leaderboard]]
+
 ### **Get Started**  
 * [[Develop |Home#what-can-you-contribute-and-how-can-you-create-contributions]]
 * [[Test |Home#test-your-contribution]]
