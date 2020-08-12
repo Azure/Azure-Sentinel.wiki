@@ -4,7 +4,23 @@
 ## What is the Azure Sentinel Community?
 [Azure Sentinel](https://docs.microsoft.com/azure/sentinel/overview) is a scalable, cloud-native, **security information event management (SIEM)** and **security orchestration automated response (SOAR)** solution. Azure Sentinel delivers intelligent security analytics and threat intelligence across the enterprise, providing a single solution for alert detection, threat visibility, proactive hunting, and threat response. 
 Azure Sentinel provides a platform for different data sources to come together. Different types of contributions like hunting, detection and investigation queries, automated workflows, visualizations, and much more can be built to use one or many of these data sources. These contributions enable relevant security insights for automated hunting, alerting, incident tracking, investigations and response experiences in Azure Sentinel.  
-Azure Sentinel Community provides a forum for the community members, aka, **Threat Hunters**, to join in and submit these contributions via GitHub Pull Requests or contribution ideas as GitHub Issues. These contributions can be just based on your idea of the value to enterprise your contribution provides or can be from the GitHub open issues list or even enhancements to existing contributions. Refer to the [Get Started](#Get-Started) section to start flowing in your submissions!
+Azure Sentinel Community provides a forum for the community members, aka, **Threat Hunters**, to join in and submit these contributions via GitHub Pull Requests or contribution ideas as GitHub Issues. These contributions can be just based on your idea of the value to enterprise your contribution provides or can be from the GitHub open issues list or even enhancements to existing contributions. Refer to the [Get Started](#Get-Started) section to flow in your submissions and [earn points and cool badges](#Threat-Hunters-Leaderboard)! 
+
+## Threat Hunters Leaderboard
+The [_**Threat Hunters leaderboard**_](https://aka.ms/sentinelgithubleaderboard) is to recognize you for all your valuable contributions to this Azure Sentinel GitHub repository! Check out the leaderboard for the current top 20 Threat Hunters. 
+
+To move up the ranks, [submit contributions](#Get-Started) in any of our categories or [file GitHub issues](https://github.com/Azure/Azure-Sentinel/issues/new?assignees=&labels=&template=bug_report.md&title=) and your score will update once the Pull Request is approved for contributions!
+### Badges
+In addition to the leaderboard points, we have badges that you can level up to. There are three types of badges: Checkpoint badges, Achiever badges and Exclusive badges.
+* The Checkpoint badges recognize the number of contributions made
+* The Achiever badges are awarded as you progress and explore different contribution areas in Azure Sentinel. The list of Achiever badges is as follows:
+  * Baby Threat Hunter - Start by making a few contributions
+  * Threat Hunter on a roll -  Make multiple contributions in a short time span
+  * Bug Hunter - Excel at [Hunting query](https://github.com/Azure/Azure-Sentinel/wiki/Contribute-to-Sentinel-GitHub-Community-of-Queries) submissions
+  * Renaissance coder - Excel at all the contribution areas in Azure Sentinel
+  * Teach Yoda - Submit good suggestions on how we can improve Azure Sentinel
+  * Soaring in the Cloud - Azure Sentinel [data connector](https://aka.ms/sentinelgithubdataconnectors) master
+* The Exclusive badges come out spontaneously and are available for a limited time - Keep an eye out for special Exclusive badges!
 
 ## Get Started
 You can contribute any of the following to enhance Azure Sentinel end-to-end customer experiences. Mash up multiple Azure Sentinel data sources for enriched experiences.
