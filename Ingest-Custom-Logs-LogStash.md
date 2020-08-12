@@ -1,5 +1,3 @@
-## <span style="color:red"> Warning: The below logstash plug-in is not officially supported by Microsoft. Please reach out to AzureSentinel@microsoft team to get more information about private-preview plugin and updated instructions. </span>
-
 ## Installing Logstash
 Follow the Official [Installing Logstash](https://www.elastic.co/guide/en/logstash/current/installing-logstash.html#installing-logstash) instructions.
  - Install Java
@@ -15,20 +13,20 @@ Follow the Official [Installing Logstash](https://www.elastic.co/guide/en/logsta
 ```bash
 sudo apt-get update && sudo apt-get install logstash
 ```
-## Installing the Azure Log Analytics output plugin for Logstash
-Follow the installtion instructions from github for [logstash-output--azure_loganalytics](https://github.com/yokawasa/logstash-output-azure_loganalytics#installation)
+## Installing the Microsoft Log Analytics output plugin for Logstash
+Follow the installtion instructions from Azure Sentinel Github Dataconnectors for [microsoft-logstash-output-azure-loganalytics](https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/microsoft-logstash-output-azure-loganalytics)
 
 ``` 
-bin/plugin install logstash-output-azure_loganalytics
+bin/plugin install microsoft-logstash-output-azure-loganalytics
 # or
-bin/logstash-plugin install logstash-output-azure_loganalytics  (Newer versions of Logstash)
+bin/logstash-plugin install microsoft-logstash-output-azure-loganalytics  (Newer versions of Logstash)
 ```
 
 ## Configuration File Example
 Check the example configuration file. You can also find more configuration examples in the Azure Sentinel Community github under [parsers](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers/Logstash/)
 ```
 output {
-    azure_loganalytics {
+    microsoft-logstash-output-azure-loganalytics {
         customer_id => "<OMS WORKSPACE ID>"
         shared_key => "<CLIENT AUTH KEY>"
         log_type => "<LOG TYPE NAME>"
@@ -44,3 +42,8 @@ output {
 ```
 bin/logstash -f config-file.conf
 ```
+
+## Scalable SYSLOG CEF Collection using Logstash and VMSS
+If you are looking for ARM template to do scalable syslog CEF collection using Logstash, refer the DataConnector for more instructions.
+
+[Scalable SYSLOG CEF Collection using Logstash and VMSS](https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/Logstash-VMSS)
