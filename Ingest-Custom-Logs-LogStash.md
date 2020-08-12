@@ -38,7 +38,7 @@ output {
 }
 ```
 
-## Ingest custom logs using Azure Log Analytics output plugin for Logstash
+## Ingest custom logs using Microsoft Log Analytics output plugin for Logstash
 ```
 bin/logstash -f config-file.conf
 ```
