@@ -27,13 +27,12 @@ Check the example configuration file. You can also find more configuration examp
 ```
 output {
     microsoft-logstash-output-azure-loganalytics {
-        customer_id => "<OMS WORKSPACE ID>"
-        shared_key => "<CLIENT AUTH KEY>"
-        log_type => "<LOG TYPE NAME>"
+        workspace_id => "<OMS WORKSPACE ID>"
+        workspace_key => "<CLIENT AUTH KEY>"
+        custom_log_table_name => "<LOG TYPE NAME>"
         key_names  => ['key1','key2','key3'..] ## list of Key names
-        key_types => {'key1'=> 'string' 'key2'=>'double' 'key3'=>'boolean' .. }
         flush_items => <FLUSH_ITEMS_NUM>
-        flush_interval_time => <FLUSH INTERVAL TIME(sec)>
+        plugin_flush_interval => <FLUSH INTERVAL TIME(sec)>
     }
 }
 ```
