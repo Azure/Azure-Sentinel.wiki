@@ -107,7 +107,17 @@ Indicates the confidence level of the detections
 * High – These are high confidence, rare detections that are generally guaranteed to indicate compromise or a high level impact of an attack.
 
 ## requiredDataConnectors
-
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>If there is no current data connector mapping, then this entire section should be left out</td>
+        </tr>
+        <tr>
+            <td>GitHub contains a general list based on [folder structure](https://github.com/Azure/Azure-Sentinel/tree/master/Detections).</td>
+        </tr>
+    </tbody>
+</table>
 ## connectorId
 <table>
     </thead>
