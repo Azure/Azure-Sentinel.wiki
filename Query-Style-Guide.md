@@ -287,7 +287,7 @@ Table below has the built in connectorId and dataTypes mappings for the UX:
   </tr>
   <tr>
     <td class="tg-0pky">Office365</td>
-    <td class="tg-0pky">OfficeActivity (SharePoint) | OfficeActivity (Exchange)</td>
+    <td class="tg-0pky">OfficeActivity (SharePoint) | OfficeActivity (Exchange) | OfficeActivity (Teams)</td>
   </tr>
   <tr>
     <td class="tg-0pky">OfficeATP</td>
