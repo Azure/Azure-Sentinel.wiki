@@ -482,6 +482,9 @@ Mapping is the process of extracting entities from query’s results. In current
 * IPCustomEntity
     * This is generally the IP, IPAddress, ClientIP, RemoteIP, DestinationIP property depending on the datatype
     * Extracted field is mapped as IP.Address
+* URLCustomEntity
+    * This is generally the URL, URLClicked, RequestURL, Site_Url, csUriQuery property depending on the datatype
+    
 
 At the end of your query, use the following syntax to map the entities for easy Rule creation, example:
 <table>
