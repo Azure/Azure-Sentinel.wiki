@@ -1,5 +1,2 @@
-### Coming soon: Investigation Insights - Overview
+### Investigation Insights - Overview
 
-This workbook provides...
-
-<insert link>
