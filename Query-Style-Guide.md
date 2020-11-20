@@ -464,12 +464,25 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
     </thead>
     <tbody>
         <tr>
-            <td>Required for Detections and Hunting Queries</td>
+            <td>Required for Detections and recommended for Hunting Queries</td>
         </tr>
     </tbody>
 </table>
 
-Mapping is the process of extracting entities from query’s results. In current version only one entity of each type can be extracted (per result entry). The extraction is based on the following:
+Mapping is the process of extracting entities from query’s results for later use in features such as the Investigation Graph, Incidents, Bookmarks. We now have an old and a new entity mapping method.  During the transition phase, you must still include both.
+
+### Old Entity mapping method 
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Still Required</td>
+        </tr>
+    </tbody>
+</table>
+
+Only one entity of each type can be extracted (per result entry). The extraction is based on the following:
+
 * timestamp
     * This is generally TimeGenerated
 * AccountCustomEntity
@@ -491,14 +504,53 @@ At the end of your query, use the following syntax to map the entities for easy 
     </thead>
     <tbody>
         <tr>
-            <td>For non-Summarized - | extend timestamp = TimeGenerated, HostCustomEntity = Computer, AccountCustomEntity = UserPrincipalName, IPCustomEntity = RemoteIP</td>
+            <td>For non-Summarized - | extend timestamp = TimeGenerated, HostCustomEntity = Computer, AccountCustomEntity = UserPrincipalName, IPCustomEntity = RemoteIP, URLCustomEntity = URL</td>
         </tr>
         <tr>
-            <td>For summarized - | extend timestamp = StartTime, HostCustomEntity = Computer, AccountCustomEntity = UserPrincipalName, IPCustomEntity = RemoteIP</td>
+            <td>For summarized - | extend timestamp = StartTime, HostCustomEntity = Computer, AccountCustomEntity = UserPrincipalName, IPCustomEntity = RemoteIP, URLCustomEntity = URL</td>
         </tr>
     </tbody>
 </table>
 
+### New Entity mapping method
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Required</td>
+        </tr>
+    </tbody>
+</table>
+
+Mapping entities now supports Entity Type and Entity Identifier.  The list of types is [here](https://docs.microsoft.com/azure/sentinel/identify-threats-with-entity-behavior-analytics#entity-identifiers), identifier list to be added in the future.
+
+Add a new section to the YAML template after the Query section for each entity type you want to assign.  At least 1 EntityType is required.
+
+**Note:** The field referenced for **columnName** not required to be the old name mapping.  In the example below **AccountCustomEntity** is used, it could be **SubjectAccount** or **UserPrincipalNam**e, but it **MUST** be an output from your query.
+***
+```yaml 
+entityMappings:
+  - entityType: Account
+    fieldMappings:
+      - identifier: FullName
+        columnName: AccountCustomEntity
+  - entityType: Host
+    fieldMappings:
+      - identifier: FullName
+        columnName: HostCustomEntity
+  - entityType: IP
+    fieldMappings:
+      - identifier: IpAddress
+        columnName: ClientIP
+  - entityType: DNS
+    fieldMappings:
+      - identifier: DomainName
+        columnName: Name
+```
+***
+
 ## Full Examples
 https://github.com/Azure/Azure-Sentinel/blob/master/Detections/SigninLogs/FailedLogonToAzurePortal.yaml
+
 https://github.com/Azure/Azure-Sentinel/blob/master/Hunting%20Queries/SecurityEvent/ProcessEntropy.yaml
+***
