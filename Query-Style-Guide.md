@@ -459,7 +459,7 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
     * Bring thru both the min() and max() like so - | summarize StartTime = max(TimeGenerated), EndTime = min(TimeGenerated)
     * Use only StartTime and EndTime, do **NOT** assign the fields the names StartTimeUtc or EndTimeUtc as this can conflict with UX preferences by users
 
-## Entity Mapping
+## entityMappings
 <table>
     </thead>
     <tbody>
@@ -469,7 +469,9 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
     </tbody>
 </table>
 
-Mapping is the process of extracting entities from query’s results for later use in features such as the Investigation Graph, Incidents, Bookmarks. We now have an old and a new entity mapping method.  During the transition phase, you must still include both.
+Mapping is the process of extracting entities from query’s results for later use in features such as the Investigation Graph, Incidents, Bookmarks. 
+
+We now have an old and a new entity mapping method.  During the transition phase, you must still include both.
 
 ### Old Entity mapping method 
 <table>
@@ -526,7 +528,20 @@ Mapping entities now supports Entity Type and Entity Identifier.  The list of ty
 
 Add a new section to the YAML template after the Query section for each entity type you want to assign.  At least 1 EntityType is required.
 
-**Note:** The field referenced for **columnName** not required to be the old name mapping.  In the example below **AccountCustomEntity** is used, it could be **SubjectAccount** or **UserPrincipalNam**e, but it **MUST** be an output from your query.
+**Note:** The field referenced for **columnName** not required to be the old name mapping.  In the example below **AccountCustomEntity** is used, it could be **SubjectAccount** or **UserPrincipalName**, but it **MUST** be an output from your query.
+
+#### General format of new entity mapping
+```yaml 
+entityMappings:
+  - entityType: <EntityType>
+    fieldMappings:
+      - identifier: <V3PropertyName>
+        columnName: <ColumnName>
+      - identifier: ... # Up to 3 identifiers
+  - entityType: ... # Up to 5 entity mappings
+```
+
+#### Example of new entity mapping
 ***
 ```yaml 
 entityMappings:
@@ -540,7 +555,7 @@ entityMappings:
         columnName: HostCustomEntity
   - entityType: IP
     fieldMappings:
-      - identifier: IpAddress
+      - identifier: Address
         columnName: ClientIP
   - entityType: DNS
     fieldMappings:
@@ -548,6 +563,12 @@ entityMappings:
         columnName: Name
 ```
 ***
+
+#### Limitations and Rules
+- Up to 5 entity mappings can be defined per template.
+- Up to 3 field mappings (i.e. identifiers) can be defined per entity mapping.
+- The ```entityType``` **MUST** match one of the entries in [this enum](https://msazure.visualstudio.com/One/_git/ASI-Common?path=%2Fsrc%2FContracts%2FAnalyticsManagementContracts%2FModel%2FInternal%2FEntityType%2FEntityType.cs).
+- The identifiers **MUST** match the property names in Alert Contracts V3 (**case sensitively**). You can see the property names for each entity under [this directory](https://msazure.visualstudio.com/One/_git/Rome-Detection-AlertContracts?path=%2Fsrc%2FAlertContracts%2FV3%2FEntities)
 
 ## Full Examples
 https://github.com/Azure/Azure-Sentinel/blob/master/Detections/SigninLogs/FailedLogonToAzurePortal.yaml
