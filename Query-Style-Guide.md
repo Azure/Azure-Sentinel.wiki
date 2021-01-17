@@ -567,8 +567,8 @@ entityMappings:
 #### Limitations and Rules
 - Up to 5 entity mappings can be defined per template.
 - Up to 3 field mappings (i.e. identifiers) can be defined per entity mapping.
-- The ```entityType``` **MUST** match one of the entries in [this enum](https://msazure.visualstudio.com/One/_git/ASI-Common?path=%2Fsrc%2FContracts%2FAnalyticsManagementContracts%2FModel%2FInternal%2FEntityType%2FEntityType.cs).
-- The identifiers **MUST** match the property names in Alert Contracts V3 (**case sensitively**). You can see the property names for each entity under [this directory](https://msazure.visualstudio.com/One/_git/Rome-Detection-AlertContracts?path=%2Fsrc%2FAlertContracts%2FV3%2FEntities)
+- The ```entityType``` **MUST** match one of the entries in [this enum](https://msazure.visualstudio.com/One/_git/ASI-Common?path=%2Fsrc%2FContracts%2FAnalyticsManagementContracts%2FModel%2FEntityType%2FEntityType.cs).
+- The identifiers **MUST** match the property names in Alert Contracts V3 (**case sensitively**). You can see the property names for each entity under the identifiers field of each entity type [here](https://msazure.visualstudio.com/One/_git/ASI-Portal?path=%2Fsrc%2FASIExtension%2FClient%2FData%2FCommon%2FEntities%2FEntities.ts&version=GBdevelop&_a=contents)
 
 ## Full Examples
 https://github.com/Azure/Azure-Sentinel/blob/master/Detections/SigninLogs/FailedLogonToAzurePortal.yaml
