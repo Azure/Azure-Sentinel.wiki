@@ -1,6 +1,6 @@
 Have a great idea for a hunting, investigation, detection query that can be shared with the Sentinel Community? Want that to be brought directly into the Azure Sentinel Service for direct customer use?
 
-## Well, let’s get started.
+# Well, let’s get started.
 
 **First**, what’s your idea and is there a similar query already in place. 
 * Check the current GitHub repo to see what’s there. 
@@ -12,13 +12,14 @@ Have a great idea for a hunting, investigation, detection query that can be shar
 * Is your idea similar, but slightly different? ****Excellent****, copy an existing query and change it to meet your needs.
 * Point is, the community is flexible, it can be simple queries to complex queries to custom data set queries. We want all security experts to contribute their knowledge and experience from investigations and hunting done on-prem and in the cloud.
 
-## Now onto the **How**
+# Now onto the **How**
 
-### Create a query you want to share using these guidelines:
+## Create a query you want to share using these guidelines:
 * Query header format is in [YAML](https://yaml.org/start.html).
 * Use the [Query Style Guide](https://github.com/Azure/Azure-Sentinel/wiki/Query-Style-Guide) to understand the specifics of fields in the YAML header.
 * For Detections, be sure to include the new **```entityMappings```** section at the bottom otherwise DetectionTemplateStructureValidationTests will fail.
-* Example YAML schema and format from a Detection query:
+
+### Example YAML schema and format from a Detection query:
 ```yaml
 id: 80da0a8f-cfe1-4cd0-a895-8bc1771a720e
 name: Security Event log cleared
@@ -55,7 +56,7 @@ entityMappings:
       - identifier: FullName
         columnName: HostCustomEntity
 ```
-* Example YAML schema and format from a Hunting query:
+### Example YAML schema and format from a Hunting query:
 ```yaml
 id: d0f13bb9-e713-4f89-b610-1806326a1dea
 name: Summary of user logons by logon type
@@ -81,8 +82,51 @@ query: |
   | extend timestamp = StartTimeUtc
 ```
 
+### Example parser
+Example of what a parser should look like take from the [Sysmon v12 parser](https://github.com/Azure/Azure-Sentinel/blob/master/Parsers/Sysmon/Sysmon-v12.0.txt)
+
+**Note:** This is a TXT file not a YAML file and should be in its own folder in the [Parsers folder](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers)
+```yaml
+// KQL Sysmon Event Parser
+// Last Updated Date: Sept 20,  2020
+// Sysmon Version: 12.0, Binary Version : 11.0, Schema Version: 4.40
+//
+// Sysmon Instructions:
+// If you want to print configuration schema definition of sysmon. Execute below command from command shell or powershell terminal
+// Sysmon.exe -s
+//
+// You can further customize config XML definition and install sysmon with it via below command. 
+// Sample Sysmon config XML from Swift on Security’s GitHub page : https://github.com/SwiftOnSecurity/sysmon-config/blob/master/sysmonconfig-export.xml
+// To parse DNS Events with sysmon 10, use alpha version: https://github.com/SwiftOnSecurity/sysmon-config/blob/master/z-AlphaVersion.xml
+// Sysmon.exe -i sysmonconfig-export.xml -accepteula -h sha1,md5,sha256 -n -l  
+// -n : Log all network connections and -l: log loading of modules.
+//
+// Parser Notes:
+// This parser was auto-generated based on Sysmon XML config file via tool - ossemSysmonKQLParser.py
+// Reference: https://github.com/OTRF/OSSEM/blob/master/resources/tools/ossemSysmonKQLParser.py
+// 
+//
+// Usage Instruction : 
+// Paste below query in log analytics, click on Save button and select as Function from drop down by specifying function name and alias (e.g. Sysmon_Normalized).
+// Function usually takes 10-15 minutes to activate. You can then use function alias from any other queries (e.g. Sysmon_Normalized | take 10).
+// References : 
+// Using functions in Azure monitor log queries : https://docs.microsoft.com/azure/azure-monitor/log-query/functions
+// Tech Community Blog on KQL Functions : https://techcommunity.microsoft.com/t5/Azure-Sentinel/Using-KQL-functions-to-speed-up-analysis-in-Azure-Sentinel/ba-p/712381
+//
+//query goes here
+//<snip>
+let EventData = Event
+| where Source == "Microsoft-Windows-Sysmon"
+| extend RenderedDescription = tostring(split(RenderedDescription, ":")[0])
+| project TimeGenerated, Source, EventID, Computer, UserName, EventData, RenderedDescription
+| extend EvData = parse_xml(EventData)
+| extend EventDetail = EvData.DataItem.EventData.Data
+| project-away EventData, EvData;
+//<snip>
+```
+
 ## Add in your new or updated query to GitHub
-Brand new or update to a query via these methods:
+To submit a new or updated query or parser via these methods:
 * Submit for review directly on GitHub website 
     * Browse to the folder you want to upload your file to
     * Choose Upload Files and browse to your YAML file. 
