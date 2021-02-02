@@ -586,7 +586,7 @@ entityMappings:
   - MailCluster
   - MailMessage
   - SubmissionMail
-- The identifiers **MUST** match the property names for the entityType as they appear in the following table
+- The identifiers **MUST** match the property names for the `entityType` as they appear in the following table:
 <table class="tg">
 <thead>
   <tr>
