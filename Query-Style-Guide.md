@@ -567,8 +567,108 @@ entityMappings:
 #### Limitations and Rules
 - Up to 5 entity mappings can be defined per template.
 - Up to 3 field mappings (i.e. identifiers) can be defined per entity mapping.
-- The ```entityType``` **MUST** match one of the entries in [this enum](https://msazure.visualstudio.com/One/_git/ASI-Common?path=%2Fsrc%2FContracts%2FAnalyticsManagementContracts%2FModel%2FEntityType%2FEntityType.cs).
-- The identifiers **MUST** match the property names in Alert Contracts V3 (**case sensitively**). You can see the property names for each entity under the identifiers field of each entity type [here](https://msazure.visualstudio.com/One/_git/ASI-Portal?path=%2Fsrc%2FASIExtension%2FClient%2FData%2FCommon%2FEntities%2FEntities.ts&version=GBdevelop&_a=contents)
+- The ```entityType``` **MUST** match one of the following:
+  - Account
+  - Host
+  - IP
+  - Malware
+  - File
+  - Process
+  - CloudApplication
+  - DNS
+  - AzureResource
+  - FileHash
+  - RegistryKey
+  - RegistryValue
+  - SecurityGroup
+  - URL
+  - Mailbox
+  - MailCluster
+  - MailMessage
+  - SubmissionMail
+- The identifiers **MUST** match the property names for the entityType as they appear in the following table
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-0pky">entityType</th>
+    <th class="tg-0pky">Available identifiers</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0pky">Account</td>
+    <td class="tg-0pky">Name, FullName, NTDomain, DnsDomain, UPNSuffix, Sid, AadTenantId, AadUserId, PUID, IsDomainJoined, DisplayName, ObjectGuid</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Host</td>
+    <td class="tg-0pky">DnsDomain, NTDomain, HostName, FullName, NetBiosName, AzureID, OMSAgentID, OSFamily, OSVersion, IsDomainJoined</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">IP</td>
+    <td class="tg-0pky">Address</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Malware</td>
+    <td class="tg-0pky">Name, Category</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">File</td>
+    <td class="tg-0pky">Directory, Name</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Process</td>
+    <td class="tg-0pky">ProcessId, CommandLine, ElevationToken, CreationTimeUtc</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">CloudApplication</td>
+    <td class="tg-0pky">AppId, Name, InstanceName</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">DNS</td>
+    <td class="tg-0pky">DomainName</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">AzureResource</td>
+    <td class="tg-0pky">ResourceId</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">FileHash</td>
+    <td class="tg-0pky">Algorithm, Value</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">RegistryKey</td>
+    <td class="tg-0pky">Hive, Key</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">RegistryValue</td>
+    <td class="tg-0pky">Name, Value, ValueType</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">SecurityGroup</td>
+    <td class="tg-0pky">DistinguishedName, SID, ObjectGuid</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">URL</td>
+    <td class="tg-0pky">Url</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Mailbox</td>
+    <td class="tg-0pky">MailboxPrimaryAddress, DisplayName, Upn, ExternalDirectoryObjectId, RiskLevel</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">MailCluster</td>
+    <td class="tg-0pky">NetworkMessageIds, CountByDeliveryStatus, CountByThreatType, CountByProtectionStatus, Threats, Query, QueryTime, MailCount, IsVolumeAnomaly, Source, ClusterSourceIdentifier, ClusterSourceType, ClusterQueryStartTime, ClusterQueryEndTime, ClusterGroup</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">MailMessage</td>
+    <td class="tg-0pky">Recipient, Urls, Threats, Sender, P1Sender, P1SenderDisplayName, P1SenderDomain, SenderIP, P2Sender, P2SenderDisplayName, P2SenderDomain, ReceivedDate, NetworkMessageId, InternetMessageId, Subject, BodyFingerprintBin1, BodyFingerprintBin2, BodyFingerprintBin3, BodyFingerprintBin4, BodyFingerprintBin5, AntispamDirection, DeliveryAction, DeliveryLocation, Language, ThreatDetectionMethods</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">SubmissionMail</td>
+    <td class="tg-0pky">NetworkMessageId, Timestamp, Recipient, Sender, SenderIp, Subject, ReportType, SubmissionId, SubmissionDate, Submitter</td>
+  </tr>
+</tbody>
+</table>
 
 ## Full Examples
 https://github.com/Azure/Azure-Sentinel/blob/master/Detections/SigninLogs/FailedLogonToAzurePortal.yaml
