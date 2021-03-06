@@ -73,6 +73,7 @@ A short name of the detection in the form of a label.  This should include what 
 
 Details the purpose of the query and any references such as EventID explanations or URL references
 * Starts with - "This query searches for" or "Identifies"
+* Is not a copy of the name field, it needs to be more descriptive.
 * Should attempt to be a max of 5 sentences.
 * Do **NOT** Describe the Data source (connector or datatype). 
 * Do **NOT** provide a Technical explanation for the query language used. 
@@ -367,7 +368,8 @@ The time frame that the query will run across, such as the last 3 days.
 
 How often the query runs against the data. 
 * Expressed in [Kusto Query Language](https://docs.microsoft.com/en-us/azure/kusto/query/index) (KQL) [TimeSpan](https://docs.microsoft.com/en-us/azure/kusto/query/scalar-data-types/timespan) Format
-* If the QueryPeriod is greater than or equal to 2 days (2d), the QueryFrequncy value **MUST NOT** be less than 1 hour (1h)
+* If the QueryPeriod is greater than or equal to 2 days (2d), the QueryFrequncy value **MUST NOT** be less than 1 hour (1h) and is usually only used for High severity detections
+* Customer can adjust lower if they see fit, but we don't want to impact perf in customers environments by default.
 
 ## triggerOperator
 <table>
@@ -422,7 +424,7 @@ Relevant [MITRE Tactics](https://attack.mitre.org/tactics/enterprise/)
     </thead>
     <tbody>
         <tr>
-            <td>Recommended for Detections and Hunting Queries</td>
+            <td>Required for Detections and Hunting Queries</td>
         </tr>
     </tbody>
 </table>
@@ -442,6 +444,7 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
 </table>
 
 [Kusto Query Language](https://docs.microsoft.com/en-us/azure/kusto/query/index) (KQL)
+* The query body must have at least one space in front of each line, we standardized on 2 for ease of reading.
 * If you are submitting a query for a datatype that does not have a folder in the Detections folder or Hunting Queries folder, be sure to name the sub-folder that will contain the YAML files the name of the table being queried.
     * For example if your query is against the AzureDevOpsAuditing table, then create a folder named AzureDevOpsAuditing
 * Define the human readable names for explicit constants: 
@@ -452,12 +455,14 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
     * // Removing noisy processes for an environment, adjust as needed
 * At least return every available entity field for mapping. See **Entity Mapping** below.
 * Sanitize the returned table so that it provides only the necessary properties to investigate further
-* Must include a time bounded filter such as | where TimeGenerated >= ago(1d)
+* No TimeGenerated filter is required when a simple lookback is used across the entire query.  This will be controlled by the queryPeriod value in the YAML.
+* If there is baselining or historical comparison, such as comparing today to the previous 7 days, then the query must include a time bounded filter such as | where TimeGenerated >= ago(lookback) as the YAML template does not currently support multiple queryPeriod values.
     * Recommend not using timeframes lower than 1d unless for a very specific reason
     * Not recommended to go over 14 days as performance can be impacted.
 * Summarize when needed, if you do be sure to include the time field (usually TimeGenerated) as it is needed in the Entity part.
     * Bring thru both the min() and max() like so - | summarize StartTime = max(TimeGenerated), EndTime = min(TimeGenerated)
     * Use only StartTime and EndTime, do **NOT** assign the fields the names StartTimeUtc or EndTimeUtc as this can conflict with UX preferences by users
+    * Additionally, bring thru as many fields as possible to help the user understand the context of the alert.  It is recommended you bring thru at least one of primary entities: Host, Account, IP
 
 ## entityMappings
 <table>
@@ -529,6 +534,8 @@ Mapping entities now supports Entity Type and Entity Identifier.  The list of ty
 Add a new section to the YAML template after the Query section for each entity type you want to assign.  At least 1 EntityType is required.
 
 **Note:** The field referenced for **columnName** not required to be the old name mapping.  In the example below **AccountCustomEntity** is used, it could be **SubjectAccount** or **UserPrincipalName**, but it **MUST** be an output from your query.
+
+**Note:** We have special identifier mappings for Account and Host, you can use FullName as the identifier for both of these.  See below example.
 
 #### General format of new entity mapping
 ```yaml 
