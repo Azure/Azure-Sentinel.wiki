@@ -529,7 +529,7 @@ At the end of your query, use the following syntax to map the entities for easy 
     </tbody>
 </table>
 
-Mapping entities now supports Entity Type and Entity Identifier.  The list of types is [here](https://docs.microsoft.com/azure/sentinel/identify-threats-with-entity-behavior-analytics#entity-identifiers), identifier list to be added in the future.
+Mapping entities now supports Entity Type and Entity Identifier.  The list of entity types and their identifiers can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/entities-reference#entity-types-and-identifiers) (also in the table below).
 
 Add a new section to the YAML template after the Query section for each entity type you want to assign.  At least 1 EntityType is required.
 
@@ -574,7 +574,7 @@ entityMappings:
 #### Limitations and Rules
 - Up to 5 entity mappings can be defined per template.
 - Up to 3 field mappings (i.e. identifiers) can be defined per entity mapping.
-- The ```entityType``` **MUST** match one of the following:
+- The ```entityType``` **MUST** match one of the following (case sensitive):
   - Account
   - Host
   - IP
@@ -593,7 +593,7 @@ entityMappings:
   - MailCluster
   - MailMessage
   - SubmissionMail
-- The identifiers **MUST** match the property names for the `entityType` as they appear in the following table:
+- The identifiers **MUST** match the property names for the `entityType` as they appear in the following table (case sensitive):
 <table class="tg">
 <thead>
   <tr>
