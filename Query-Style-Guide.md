@@ -548,8 +548,7 @@ entityMappings:
   - entityType: ... # Up to 5 entity mappings
 ```
 
-#### Example of new entity mapping
-***
+#### An example of new entity mapping definition
 ```yaml 
 entityMappings:
   - entityType: Account
@@ -569,7 +568,6 @@ entityMappings:
       - identifier: DomainName
         columnName: Name
 ```
-***
 
 #### Limitations and Rules
 - Up to 5 entity mappings can be defined per template.
@@ -678,6 +676,37 @@ entityMappings:
 </table>
 
 A list of all the entity types in Azure Sentinel and their identifiers can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/entities-reference). More info on entities in Azure Sentinel can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/entities-in-azure-sentinel).
+
+## customDetails
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Optional</td>
+        </tr>
+    </tbody>
+</table>
+Custom Details allows the template to surface event data in the alerts that are constructed from the events, making the event data part of the alert properties. In effect, this gives immediate event content visibility in the created security incidents, enabling triaging, investigating, drawing conclusions, and responding with much greater speed and efficiency. 
+More info on Custom Details can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/surface-custom-details-in-alerts). 
+Custom Details are defined as a key-value pairs of property name and column name.
+
+#### General format of customDetails
+```yaml 
+customDetails:
+  customDetailsProperty1: columnName1
+  customDetailsProperty2: columnName2
+  ...
+```
+
+#### An example of customDetails definition
+```yaml 
+customDetails:
+  Computers: Computer
+  IPs: ComputerIP
+```
+
+#### Limitations and Rules
+- Up to 20 custom details (i.e. key-value pairs) can be defined per template.
 
 ## Full Examples
 https://github.com/Azure/Azure-Sentinel/blob/master/Detections/SigninLogs/FailedLogonToAzurePortal.yaml
