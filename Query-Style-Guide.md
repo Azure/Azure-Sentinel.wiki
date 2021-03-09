@@ -689,6 +689,7 @@ A list of all the entity types in Azure Sentinel and their identifiers can be fo
 Custom Details allows the template to surface event data in the alerts that are constructed from the events, making the event data part of the alert properties. In effect, this gives immediate event content visibility in the created security incidents, enabling triaging, investigating, drawing conclusions, and responding with much greater speed and efficiency. 
 
 Custom Details are defined as a key-value pairs of property name and column name.
+More info on Custom Details can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/surface-custom-details-in-alerts).
 
 #### General format of customDetails
 ```yaml 
