@@ -453,6 +453,7 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
 * Use of comments to clarify the query is highly recommended.
     * Comments must be on a separate line, not at the end of a query statement line
     * // Removing noisy processes for an environment, adjust as needed
+* If you are referencing a parser instead of a table name, then be sure to be clear about this in the description and with a comment next to the parser function reference. The parser must be imported first into the workspace, otherwise these queries will not recognize it as a valid query.
 * At least return every available entity field for mapping. See **Entity Mapping** below.
 * Sanitize the returned table so that it provides only the necessary properties to investigate further
 * No TimeGenerated filter is required when a simple lookback is used across the entire query.  This will be controlled by the queryPeriod value in the YAML.
