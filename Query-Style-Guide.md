@@ -130,7 +130,7 @@ Indicates the confidence level of the detections
 </table>
 
 One or more from the list of [Data Connectors](https://docs.microsoft.com/en-us/azure/sentinel/connect-data-sources).
-connectorId: values are not exact matches to the list in the URL above. See reference below dataTypes section for connectorId and dataTypes mapping.
+connectorId: values are not exact matches to the list in the URL above. See reference below dataTypes section for connectorId and dataTypes mapping.	This needs to be the same as the [id value of data connectors](https://github.com/Azure/Azure-Sentinel/blob/master/DataConnectors/Templates/Data%20Connectors%20Template%20Guidance.md#how-to-fill-the-json-template) which is a text field. If the analytic rule or hunting query does not have a data connector dependency this can be blank.
 
 ## dataTypes
 <table>
@@ -157,7 +157,8 @@ One or more from the list of Data Types in your workspace.  GitHub contains a ge
     </tbody>
 </table>
 
-**dataTypes value is based on "name" in the dataTypes section of the JSON**
+**dataTypes value is based on "name" in the dataTypes section of the JSON** 
+** If the detection or hunting query operates on a Kusto Function/ Parser instead of the table (like Syslog, CommonEventFormat, *_CL), dataTypes should be the Kusto Function name / Parser name and not the table name. **
 
 <table>
     </thead>
