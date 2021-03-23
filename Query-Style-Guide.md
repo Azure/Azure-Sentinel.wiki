@@ -158,7 +158,8 @@ One or more from the list of Data Types in your workspace.  GitHub contains a ge
 </table>
 
 **dataTypes value is based on "name" in the dataTypes section of the JSON** 
-** If the detection or hunting query operates on a Kusto Function/ Parser instead of the table (like Syslog, CommonEventFormat, *_CL), dataTypes should be the Kusto Function name / Parser name and not the table name. **
+
+**If the detection or hunting query operates on a Kusto Function/ Parser instead of the table (like Syslog, CommonEventFormat, *_CL), dataTypes should be the Kusto Function name / Parser name and not the table name.**
 
 <table>
     </thead>
