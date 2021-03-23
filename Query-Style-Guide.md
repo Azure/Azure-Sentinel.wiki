@@ -112,10 +112,10 @@ Indicates the confidence level of the detections
     </thead>
     <tbody>
         <tr>
-            <td>If there is no current data connector mapping, then this entire section should be left out</td>
+            <td>If there is no current data connector mapping, then an open brace must be used - requiredDataConnectors: []</td>
         </tr>
         <tr>
-            <td>GitHub contains a general list based on [folder structure](https://github.com/Azure/Azure-Sentinel/tree/master/Detections).</td>
+            <td>GitHub contains a general list based on the folder structure - https://github.com/Azure/Azure-Sentinel/tree/master/Detections.</td>
         </tr>
     </tbody>
 </table>
