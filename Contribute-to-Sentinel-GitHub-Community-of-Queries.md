@@ -40,7 +40,6 @@ tactics:
 relevantTechniques:
   - T1107
 query: |
-  let timeframe = 1d;
   SecurityEvent
   | where TimeGenerated >= ago(timeframe)
   | where EventID == 1102 and EventSourceName == "Microsoft-Windows-Eventlog" 
