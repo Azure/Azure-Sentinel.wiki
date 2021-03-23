@@ -41,7 +41,6 @@ relevantTechniques:
   - T1107
 query: |
   SecurityEvent
-  | where TimeGenerated >= ago(timeframe)
   | where EventID == 1102 and EventSourceName == "Microsoft-Windows-Eventlog" 
   | summarize StartTimeUtc = min(TimeGenerated), EndTimeUtc = max(TimeGenerated), EventCount = count() by Computer, Account, EventID, Activity
   | extend timestamp = StartTimeUtc, AccountCustomEntity = Account, HostCustomEntity = Computer
