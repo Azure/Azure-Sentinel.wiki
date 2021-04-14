@@ -163,6 +163,7 @@ To submit a new or updated query or parser via these methods:
 * After submission, check the [Pull Request](https://github.com/Azure/Azure-Sentinel/pulls) for comments
 * Make changes as suggested and update your branch or explain why no change is needed. Resolve the comment when done.
 * If your Pull Request does not get approved within 7 days, please post to the Issues section.
+* Once your pull request is completed, after at most 2 weeks, your template will be available in Azure Sentinel template gallery.
 
 ## Validation failures
 If your PR has validation failures, the most common are referenced in the code landing page [Readme.md](https://github.com/Azure/Azure-Sentinel#pull-request)
