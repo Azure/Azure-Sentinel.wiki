@@ -1,5 +1,7 @@
 # SOC Process Framework
 #### Author: Rin Ure
+#### Summary:
+If you are like me, you are probably excited with how fast Azure Sentinel has grown. This means more capabilities, functions and integrations to work with. So with all that power, how do I build a SOC and operationalize my Security Operations to keep up? At long last, there is a new Workbook to help you do just that... I have spent over a decade helping to build SOCs and together at Microsoft my team of GBB's, built a SOC Process Framework Workbook that combines SOC industry standards and best practices and applied them to Azure Sentinel.
 
 |Content|Link|
 |---|---|
@@ -20,3 +22,4 @@ SOCAnalystActionsByAlert.csv
 Name the Watchlist alias as:
 #### SocRA
 Note: SocRA is case sensitive, you need an uppercase S, R and A. |
+
