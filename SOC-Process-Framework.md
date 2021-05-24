@@ -9,6 +9,7 @@ If you are like me, you are probably excited with how fast Azure Sentinel has gr
 |SOC Process Framework Workbook | https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/SOCProcessFramework.json |
 |Incident Overview Workbook, author Clive Watson for remediation and watchlist integration | https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/IncidentOverview.json |
 | Watchlist | https://github.com/Azure/Azure-Sentinel/blob/master/docs/SOCAnalystActionsByAlert.csv |
+|Get-SOCActions Playbook | https://github.com/rinure-msft/Azure-Sentinel/tree/master/Playbooks/Get-SOCActions|
 | Incident Remediation Readme| Blog: tbc
 
 ## Remediations and Actions - setup Instructions
