@@ -3,9 +3,9 @@
 
 |Content|Link|
 |---|---|
-|Blog	| https://techcommunity.microsoft.com/t5/azure-sentinel/what-s-new-azure-sentinel-soc-process-framework-workbook/ba-p/2339315 |
+|Main SOC Process Framework Blog| https://techcommunity.microsoft.com/t5/azure-sentinel/what-s-new-azure-sentinel-soc-process-framework-workbook/ba-p/2339315 |
 |SOC Process Framework Workbook | https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/SOCProcessFramework.json |
-|Incident Overview Workbook | https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/IncidentOverview.json |
+|Incident Overview Workbook, author Clive Watson for remediation and watchlist integration | https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/IncidentOverview.json |
 | Watchlist | https://github.com/Azure/Azure-Sentinel/blob/master/docs/SOCAnalystActionsByAlert.csv |
 | Incident Remediation Readme| Blog: tbc
 
