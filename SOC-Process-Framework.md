@@ -10,7 +10,7 @@ If you are like me, you are probably excited with how fast Azure Sentinel has gr
 |Incident Overview Workbook, author Clive Watson for remediation and watchlist integration | https://github.com/Azure/Azure-Sentinel/blob/master/Workbooks/IncidentOverview.json |
 | Watchlist | https://github.com/Azure/Azure-Sentinel/blob/master/docs/SOCAnalystActionsByAlert.csv |
 |Get-SOCActions Playbook | https://github.com/rinure-msft/Azure-Sentinel/tree/master/Playbooks/Get-SOCActions|
-| Incident Remediation Readme| Blog: tbc
+| Incident Overview (with Remediation) Workbook blog| Blog: tbc
 
 ## Remediations and Actions - setup Instructions
 In the [Incident Overview] Workbook, if an Alert has remediation entries, those will be shown (Basic view). Note: not all Alerts have this data. However you can provide your own set of Alerts mapped to the Alert "Title". This enhanced feature, uses a Watchlist which has an alias name of: SocRA  (Advanced view).  This new enhanced data is then shown in the Incident Overview workbook.  This allows you to provide your own set of remediations if required, maybe adding extra steps that your SOC process requires?
