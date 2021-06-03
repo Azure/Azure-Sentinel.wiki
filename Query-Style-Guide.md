@@ -699,7 +699,7 @@ More info on Custom Details can be found [here](https://docs.microsoft.com/en-us
 customDetails:
   customDetailsProperty1: columnName1
   customDetailsProperty2: columnName2
-  ...
+  ... # Up to 20 custom details
 ```
 
 #### An example of customDetails definition
