@@ -680,7 +680,7 @@ entityMappings:
 
 A list of all the entity types in Azure Sentinel and their identifiers can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/entities-reference). More info on entities in Azure Sentinel can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/entities-in-azure-sentinel).
 
-## customDetails
+## Custom Details
 <table>
     </thead>
     <tbody>
@@ -689,7 +689,7 @@ A list of all the entity types in Azure Sentinel and their identifiers can be fo
         </tr>
     </tbody>
 </table>
-Custom Details allows the template to surface event data in the alerts that are constructed from the events, making the event data part of the alert properties. In effect, this gives immediate event content visibility in the created security incidents, enabling triaging, investigating, drawing conclusions, and responding with much greater speed and efficiency. 
+Custom Details allow the template to surface event data in the alerts that are constructed from the events, making the event data part of the alert properties. In effect, this gives immediate event content visibility in the created security incidents, enabling triaging, investigating, drawing conclusions, and responding with much greater speed and efficiency. 
 
 Custom Details are defined as a key-value pairs of property name and column name.
 More info on Custom Details can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/surface-custom-details-in-alerts).
@@ -712,8 +712,42 @@ customDetails:
 #### Limitations and Rules
 - Up to 20 custom details (i.e. key-value pairs) can be defined per template.
 
+
+## Alert Details
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Optional</td>
+        </tr>
+    </tbody>
+</table>
+
+Alert Details allow analytic rules to have dynamic values for the Displayed name, Description, Tactics and Severity properties of the alert. By using dynamic alert details, the same rule can generate different incidents, for example with different severity. Also, the information displayed to the analyst can include variable information such as relevant entity names to help the analyst understand the incident faster.
+
+The schema for Dynamic Alert Details:
+```yaml
+alertDetailsOverride:
+  alertDisplayNameFormat: free text with field names embedded using the format {{columnName}} # Up to 256 chars
+  alertDescriptionFormat: free text with field names embedded using the format  {{columnName}} # Up to 5000 chars
+  alertTacticsColumnName: dynamicTacticColumnName
+  alertSeverityColumnName: dynamicSeverityColumnName
+```
+
+An example of Dynamic Alert Details:
+```yaml
+alertDetailsOverride:
+  alertDisplayNameFormat: rule {{columnName1}} display name
+  alertDescriptionFormat: rule {{columnName2}} display name
+  alertTacticsColumnName: dynamicTactic
+  alertSeverityColumnName: dynamicSeverity
+```
+
+where columnName1, columnName2, dynamicTactic, and dynamicSeverity are output fields of the scheduled alert query.
+
 ## Full Examples
 https://github.com/Azure/Azure-Sentinel/blob/master/Detections/SigninLogs/FailedLogonToAzurePortal.yaml
 
 https://github.com/Azure/Azure-Sentinel/blob/master/Hunting%20Queries/SecurityEvent/ProcessEntropy.yaml
+
 ***
