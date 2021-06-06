@@ -29,7 +29,7 @@ This is a standard GUID. You can generate from just about any development tool o
     </tbody>
 </table>
 
-A short name of the detection in the form of a label.  This should include what the detection is about without reading the full description. 
+A short name of the detection in the form of a label.  This should include what the detection is about without reading the full description. Note that you can use alertDetailsOverride to provide a dynamic name that will make it easier for analysts to understand the alert.
 * It should be clear which entities are performing the suspicious activities on which datatype.
 * Use **Sentence** case capitalization
 * Do **NOT** end with a period
@@ -71,7 +71,7 @@ A short name of the detection in the form of a label.  This should include what 
     </tbody>
 </table>
 
-Details the purpose of the query and any references such as EventID explanations or URL references
+Details the purpose of the query and any references such as EventID explanations or URL references. Note that you can use alertDetailsOverride to provide a dynamic description that will make it easier for analysts to understand the alert.
 * Starts with - "This query searches for" or "Identifies"
 * Is not a copy of the name field, it needs to be more descriptive.
 * Should attempt to be a max of 5 sentences.
@@ -102,7 +102,7 @@ Details the purpose of the query and any references such as EventID explanations
     </tbody>
 </table>
 
-Indicates the confidence level of the detections
+Indicates the confidence level of the detections. Note that you can use alertDetailsOverride to provide a dynamic severity that will depend on the actual outcome of the query.
 * Low – Could potentially cause noise or is a detection that would need additional detections to raise the overall severity.
 * Medium – These are generally quiet but may require some additional investigation to verify the impact of the attack.
 * High – These are high confidence, rare detections that are generally guaranteed to indicate compromise or a high level impact of an attack.
@@ -119,6 +119,7 @@ Indicates the confidence level of the detections
         </tr>
     </tbody>
 </table>
+
 ## connectorId
 <table>
     </thead>
@@ -417,7 +418,7 @@ If the AlertTriggerOperator is set to Greater Than and the AlertTriggerThreshold
     </tbody>
 </table>
 
-Relevant [MITRE Tactics](https://attack.mitre.org/tactics/enterprise/) 
+Relevant [MITRE Tactics](https://attack.mitre.org/tactics/enterprise/). Note that you can use alertDetailsOverride to provide a dynamic tactic that will depend on the actual outcome of the query.
 * The name MUST NOT have any spaces
 * Example – InitialAccess or LateralMovement
 
@@ -466,6 +467,22 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
     * Bring thru both the min() and max() like so - | summarize StartTime = max(TimeGenerated), EndTime = min(TimeGenerated)
     * Use only StartTime and EndTime, do **NOT** assign the fields the names StartTimeUtc or EndTimeUtc as this can conflict with UX preferences by users
     * Additionally, bring thru as many fields as possible to help the user understand the context of the alert.  It is recommended you bring thru at least one of primary entities: Host, Account, IP
+
+## eventGroupingSettings
+
+An alert rule can create a separate alert for each result of the query. For example, a rule that identifies 3rd party alerts in the event steam, may want to create an Azure Sentinel alert record for each source alert.
+
+For single alert for all query results (the default), use
+```yaml 
+eventGroupingSettings:
+  aggregationKind: SingleAlert
+```
+
+For an alert per result use:
+```yaml 
+eventGroupingSettings:
+  aggregationKind: AlertPerResult
+```
 
 ## entityMappings
 <table>
@@ -680,7 +697,7 @@ entityMappings:
 
 A list of all the entity types in Azure Sentinel and their identifiers can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/entities-reference). More info on entities in Azure Sentinel can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/entities-in-azure-sentinel).
 
-## Custom Details
+## customDetails
 <table>
     </thead>
     <tbody>
@@ -713,7 +730,7 @@ customDetails:
 - Up to 20 custom details (i.e. key-value pairs) can be defined per template.
 
 
-## Alert Details
+## alertDetailsOverride
 <table>
     </thead>
     <tbody>
