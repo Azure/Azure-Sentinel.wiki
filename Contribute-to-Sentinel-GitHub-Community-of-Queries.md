@@ -53,6 +53,7 @@ entityMappings:
     fieldMappings:
       - identifier: FullName
         columnName: HostCustomEntity
+version: 1.0.0
 ```
 ### Example YAML schema and format from a Hunting query:
 ```yaml
