@@ -766,8 +766,8 @@ where columnName1, columnName2, dynamicTactic, and dynamicSeverity are output fi
 _This feature is currently being implemented_
 
 This is the version of this template.
-When customer creates a rule based on a template, sentinel saves the version of the template that this rule was created from.
-Then, if a new version of the template is being published, customers will be notified in the UX that a new version is available.
+When customer creates a rule based on a template, sentinel saves the version of the template that this rule was created from. <br>
+Then, if a new version of the template is being published, customers will be notified in the UX that a new version is available. <br>
 The version is in the format a.b.c, when a is the major version, b is the minor version, and c is a patch.
 
 
