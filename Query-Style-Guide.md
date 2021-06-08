@@ -765,7 +765,16 @@ alertDetailsOverride:
 where columnName1, columnName2, dynamicTactic, and dynamicSeverity are output fields of the scheduled alert query.
 
 ## Version
-_This feature is currently being implemented_
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Required for Detections only</td>
+        </tr>
+    </tbody>
+</table>
+
+__This feature is currently being implemented__
 
 This is the version of this template.
 When customer creates a rule based on a template, sentinel saves the version of the template that this rule was created from. <br>
