@@ -385,7 +385,7 @@ How often the query runs against the data. Queries can run as frequent as every 
     </tbody>
 </table>
 
-Indicates the mechanism that triggers the alert, such as **greater than** a count of 6.
+Indicates the mechanism that triggers the alert, such as **greater than** a count of 6 (in this case, an alert will be triggered if the number of results returned from the query is higher than 6).
 
 Supported values:
 * gt – Greater Than
@@ -402,12 +402,12 @@ Supported values:
     </tbody>
 </table>
 
-Indicates the threshold count related to the mechanism that triggers the alert, such as equal to **1**
+Indicates the threshold count related to the mechanism that triggers the alert, such as equal to **1**.
 
 Supported Values:
-* Int – Any integer starting with 0.
+* Int – Any integer between 0 and 10000.
 
-If the AlertTriggerOperator is set to Greater Than and the AlertTriggerThreshold is set to 1, then the alert will only trigger if there is more than 1 of these alerts.
+If the AlertTriggerOperator is set to Greater Than and the AlertTriggerThreshold is set to 1, then the alert will trigger if the number of results from the query is higher than 1.
 
 ## tactics
 <table>
@@ -447,6 +447,7 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
     </tbody>
 </table>
 
+This is the query that will run every "QueryFrequency" time, and trigger an alert if the number of results from the query meets the condition defined in "triggerThreshold" and "triggerOperator". <br>
 [Kusto Query Language](https://docs.microsoft.com/en-us/azure/kusto/query/index) (KQL)
 * The query body must have at least one space in front of each line, we standardized on 2 for ease of reading.
 * If you are submitting a query for a datatype that does not have a folder in the Detections folder or Hunting Queries folder, be sure to name the sub-folder that will contain the YAML files the name of the table being queried.
@@ -763,7 +764,7 @@ alertDetailsOverride:
 
 where columnName1, columnName2, dynamicTactic, and dynamicSeverity are output fields of the scheduled alert query.
 
-### Version
+## Version
 _This feature is currently being implemented_
 
 This is the version of this template.
