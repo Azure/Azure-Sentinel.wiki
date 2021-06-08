@@ -1,4 +1,4 @@
-## Goal
+__## Goal
 This document aims to create a uniform style for Sentinel content provided to and by Microsoft.  We encourage external contributors to follow this same guidance, but this is not enforced.  Microsoft will review and update any query that is pulled into the Azure Sentinel UX with the requirements below as needed.
 
 # Detections and Hunting Queries
@@ -774,7 +774,7 @@ where columnName1, columnName2, dynamicTactic, and dynamicSeverity are output fi
     </tbody>
 </table>
 
-__This feature is currently being implemented__
+___This feature is currently being implemented___
 
 This is the version of this template.
 When customer creates a rule based on a template, sentinel saves the version of the template that this rule was created from. <br>
