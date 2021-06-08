@@ -355,7 +355,7 @@ Table below has the built in connectorId and dataTypes mappings for the UX:
 </table>
 
 The time frame that the query will run across, such as the last 3 days.
-* Expressed in Kusto Query Language (KQL) TimeSpan Format
+* Expressed in Kusto Query Language (KQL) TimeSpan Format (for example - 3 days is 3d, 2 hours is 2h).
 * Any learning or reference period **MUST** be included within this time. 
 * Maximal Value Supported (technical limitation): **14d**
 
@@ -369,9 +369,10 @@ The time frame that the query will run across, such as the last 3 days.
     </tbody>
 </table>
 
-How often the query runs against the data. 
+How often the query runs against the data. Queries can run as frequent as every 5 minutes or as infrequent as every 2 weeks.
 * Expressed in [Kusto Query Language](https://docs.microsoft.com/en-us/azure/kusto/query/index) (KQL) [TimeSpan](https://docs.microsoft.com/en-us/azure/kusto/query/scalar-data-types/timespan) Format
-* If the QueryPeriod is greater than or equal to 2 days (2d), the QueryFrequncy value **MUST NOT** be less than 1 hour (1h) and is usually only used for High severity detections
+* QueryFrequency must be less than, or equal to, the QueryPeriod.
+* If the QueryPeriod is greater than or equal to 2 days (2d), the QueryFrequency value **MUST NOT** be less than 1 hour (1h) and is usually only used for High severity detections
 * Customer can adjust lower if they see fit, but we don't want to impact perf in customers environments by default.
 
 ## triggerOperator
