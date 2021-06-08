@@ -15,7 +15,7 @@ File format is [YAML](https://yaml.org/start.html) and should be validated with 
     </tbody>
 </table>
 
-This is a standard GUID. You can generate from just about any development tool or from PowerShell via the [New-GUID cmdlet](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/new-guid?view=powershell-6).
+This is a standard GUID. You can generate from just about any development tool, online GUID generator, or from PowerShell via the [New-GUID cmdlet](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/new-guid?view=powershell-6).
 * Must NOT collide with other GUIDs.
 * Be cautious when reusing files. 
   
