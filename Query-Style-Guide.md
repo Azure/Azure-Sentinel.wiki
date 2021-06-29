@@ -1,4 +1,4 @@
-__## Goal
+## Goal
 This document aims to create a uniform style for Sentinel content provided to and by Microsoft.  We encourage external contributors to follow this same guidance, but this is not enforced.  Microsoft will review and update any query that is pulled into the Azure Sentinel UX with the requirements below as needed.
 
 # Detections and Hunting Queries
