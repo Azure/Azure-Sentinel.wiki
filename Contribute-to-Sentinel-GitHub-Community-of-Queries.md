@@ -17,7 +17,9 @@ Have a great idea for a hunting, investigation, detection query that can be shar
 ## Create a query you want to share using these guidelines:
 * Query header format is in [YAML](https://yaml.org/start.html).
 * Use the [Query Style Guide](https://github.com/Azure/Azure-Sentinel/wiki/Query-Style-Guide) to understand the specifics of fields in the YAML header.
-* For Detections, be sure to include the new **```entityMappings```** section at the bottom otherwise DetectionTemplateStructureValidationTests will fail.
+* The Query section is limited to 10,000 characters, see further details in [Query Style Guide](https://github.com/Azure/Azure-Sentinel/wiki/Query-Style-Guide).
+* For Detections and Hunting Queries, be sure to include the new **```entityMappings```** section at the bottom otherwise DetectionTemplateStructureValidationTests will fail. Currently, this is limited to 5 separate ```entityTypes```.
+
 
 ### Example YAML schema and format from a Detection query:
 ```yaml
