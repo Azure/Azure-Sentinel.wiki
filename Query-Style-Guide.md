@@ -449,6 +449,7 @@ Relevant [MITRE Techniques](https://attack.mitre.org/matrices/enterprise/) ID
 
 This is the query that will run every "QueryFrequency" time, and trigger an alert if the number of results from the query meets the condition defined in "triggerThreshold" and "triggerOperator". <br>
 [Kusto Query Language](https://docs.microsoft.com/en-us/azure/kusto/query/index) (KQL)
+* The query is limited to 10,000 characters.  If your query section is longer, then look to reduce the number of characters.  Generally, this is due to including a static list of items used for comparison in the query body. It is recommended that these lists are moved to using a [Watchlist function](https://docs.microsoft.com/en-us/azure/sentinel/watchlists), [custom json/csv](https://github.com/Azure/Azure-Sentinel/blob/master/Detections/MultipleDataSources/ExchangeServerVulnerabilitiesMarch2021IoCs.yaml) with your list or [custom function](https://techcommunity.microsoft.com/t5/azure-sentinel/using-kql-functions-to-speed-up-analysis-in-azure-sentinel/ba-p/712381) with your list.
 * The query body must have at least one space in front of each line, we standardized on 2 for ease of reading.
 * If you are submitting a query for a datatype that does not have a folder in the Detections folder or Hunting Queries folder, be sure to name the sub-folder that will contain the YAML files the name of the table being queried.
     * For example if your query is against the AzureDevOpsAuditing table, then create a folder named AzureDevOpsAuditing
