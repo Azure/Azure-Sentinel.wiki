@@ -286,6 +286,10 @@ Table below has the built in connectorId and dataTypes mappings for the UX:
     <td class="tg-0pky">SecurityAlert (MDATP)</td>
   </tr>
   <tr>
+    <td class="tg-0pky">MicrosoftThreatProtection</td>
+    <td class="tg-0pky">DeviceEvents | DeviceFileEvents | DeviceImageLoadEvents | DeviceInfo | DeviceLogonEvents | DeviceNetworkEvents | DeviceProcessEvents | DeviceRegistryEvents</td>
+  </tr>    
+  <tr>
     <td class="tg-0pky">WAF</td>
     <td class="tg-0pky">AzureDiagnostics (Application Gateways)</td>
   </tr>
