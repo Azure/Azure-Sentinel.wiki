@@ -38,5 +38,8 @@ Syntax support may change and causes failures that did not occur originally.
     * This should work in all situations now - tostring(parse_json(tostring(InitiatedBy.user)).userPrincipalName)
     * But, as I said…best way is to use the Extend feature in the results
 
+### Let statements
+When using `let` statements in a query ensure that the name assigned with let does not clash with a saved function in your workspace.
+Best practice is to ensure you use camel case for variable names defined with `let` to avoid clashes with build in names that conform to pascal case.
 
 
