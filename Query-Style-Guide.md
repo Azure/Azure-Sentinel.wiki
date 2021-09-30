@@ -30,7 +30,7 @@ This is a standard GUID. You can generate from just about any development tool, 
 </table>
 
 This specifies the kind of detection. Accepted values are:
-* "scheduled" - requires defining addition properties explained below
+* "scheduled" - requires defining additional properties explained below
 * "NRT" - Near Real Time
   
 ## name
