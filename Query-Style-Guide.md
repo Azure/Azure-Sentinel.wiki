@@ -367,7 +367,7 @@ Table below has the built in connectorId and dataTypes mappings for the UX:
     </thead>
     <tbody>
         <tr>
-            <td>Required for Detections only</td>
+            <td>Required for Scheduled Detections only</td>
         </tr>
     </tbody>
 </table>
@@ -382,7 +382,7 @@ The time frame that the query will run across, such as the last 3 days.
     </thead>
     <tbody>
         <tr>
-            <td>Required for Detections only</td>
+            <td>Required for Scheduled Detections only</td>
         </tr>
     </tbody>
 </table>
@@ -398,7 +398,7 @@ How often the query runs against the data. Queries can run as frequent as every 
     </thead>
     <tbody>
         <tr>
-            <td>Required for Detections only</td>
+            <td>Required for Scheduled Detections only</td>
         </tr>
     </tbody>
 </table>
@@ -415,7 +415,7 @@ Supported values:
     </thead>
     <tbody>
         <tr>
-            <td>Required for Detections only</td>
+            <td>Required for Scheduled Detections only</td>
         </tr>
     </tbody>
 </table>
