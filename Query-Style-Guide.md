@@ -489,6 +489,29 @@ This is the query that will run every "QueryFrequency" time, and trigger an aler
     * Use only StartTime and EndTime, do **NOT** assign the fields the names StartTimeUtc or EndTimeUtc as this can conflict with UX preferences by users
     * Additionally, bring thru as many fields as possible to help the user understand the context of the alert.  It is recommended you bring thru at least one of primary entities: Host, Account, IP
 
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Required for Hunting Queries</td>
+        </tr>
+    </tbody>
+</table>
+
+Hunting queries should not include a lookback timeframe unless the query is a join or has a need for a very specific lookback time.  The Hunting blade in Azure Sentinel passes in the lookback time to the query. **Do not** include this type of filter in your queries submitted to the Hunting folder.
+``
+| where TimeGenerated >= ago(7d)
+``
+If a lookback time is required as is for [this hunting query](https://github.com/Azure/Azure-Sentinel/blob/master/Hunting%20Queries/SigninLogs/MFAUserBlocked.yaml) then the time values need to be mapped a specific way.
+
+* Implementation example:
+
+  `let starttime = todatetime('{{StartTimeISO}}');`
+
+  `let endtime = todatetime('{{EndTimeISO}}');`
+
+  `let lookback = starttime - 7d;`
+
 ## eventGroupingSettings
 
 An alert rule can create a separate alert for each result of the query. For example, a rule that identifies 3rd party alerts in the event steam, may want to create an Azure Sentinel alert record for each source alert.
@@ -533,8 +556,9 @@ We now have an old and a new entity mapping method.  During the transition phase
     * This is generally TimeGenerated
 
 * Implementation examples:
-    * | extend timestamp = TimeGenerated
-    * | extend timestamp = StartTime
+`| extend timestamp = TimeGenerated`
+or
+`| extend timestamp = StartTime`
 
 ### Old Entity mapping method 
 <table>
