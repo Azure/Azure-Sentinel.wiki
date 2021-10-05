@@ -519,12 +519,29 @@ Mapping is the process of extracting entities from query’s results for later u
 
 We now have an old and a new entity mapping method.  During the transition phase, you must still include both.
 
+### Hunting query prefer to include
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Can be included, not required but supports common term for time value in the results</td>
+        </tr>
+    </tbody>
+</table>
+
+* timestamp
+    * This is generally TimeGenerated
+
+* Implementation examples:
+    * | extend timestamp = TimeGenerated
+    * | extend timestamp = StartTime
+
 ### Old Entity mapping method 
 <table>
     </thead>
     <tbody>
         <tr>
-            <td>Still Required</td>
+            <td>Can be included, not required</td>
         </tr>
     </tbody>
 </table>
