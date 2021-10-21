@@ -116,10 +116,15 @@ Details the purpose of the query and any references such as EventID explanations
     </tbody>
 </table>
 
-Indicates the confidence level of the detections. Note that you can use alertDetailsOverride to provide a dynamic severity that will depend on the actual outcome of the query.
-* Low – Could potentially cause noise or is a detection that would need additional detections to raise the overall severity.
-* Medium – These are generally quiet but may require some additional investigation to verify the impact of the attack.
-* High – These are high confidence, rare detections that are generally guaranteed to indicate compromise or a high level impact of an attack.
+The level of impact on a target environment caused by the activity the analytic is triggered on should it be a true positive.
+* **Low:** Immediate impact is minimal and a threat actor would likely need to conduct multiple steps before achieving impact on an environment.
+* **Medium:** The threat actor could perform some impact on the environment with this activity but it would be limited in scope or require additional activity.
+* **High:** The activity identified provides the threat actor with wide ranging access to conduct actions on the environment, or is triggered by impact on the environment.
+
+Additional Notes:
+* Severity level defaults are not a guarantee of current or environment impact level.
+* This applies only to Azure Sentinel analytic templates.  Severity in the Alerts table is otherwise controlled by the security service for which the alert came from.
+* You can use alertDetailsOverride to provide a dynamic severity that will depend on the actual outcome of the query.
 
 ## requiredDataConnectors
 <table>
