@@ -13,7 +13,8 @@
 * [[Publications|Community-Publications]]
 * [[Tools and Detection Resources|Community-Tools-and-Detection-Resources]]
 
-### **[[Resources |Home#Resources]]**
+### **Resources**
+* [[Questions/Feedback |Home#resources]]
 
 ### **Data Collection**
 * Ingest Custom Logs via REST API
