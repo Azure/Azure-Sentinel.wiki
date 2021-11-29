@@ -51,6 +51,7 @@ Functionally validate whether your contribution works by trying it out in Micros
 After you have developed and tested your contribution works as expected, follow the [general contribution guidelines for Microsoft Sentinel](https://aka.ms/sentinelgithubcontributionguidelines) to open a Pull Request to submit your contribution. We will review your submission prior to merging your PR within 7 days.  
 
 ## Resources
+### Questions or Feedback
 We value your feedback. Here are some channels to help surface your questions or feedback:
 1. General product specific Q&A – Join in the [Microsoft Sentinel Tech Community conversations](https://techcommunity.microsoft.com/t5/Azure-Sentinel/bd-p/AzureSentinel)
 1. Product specific feature requests – Upvote or post new on [Microsoft Sentinel user voice](https://aka.ms/sentinel/uservoice)
