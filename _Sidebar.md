@@ -14,7 +14,7 @@
 * [[Tools and Detection Resources|Community-Tools-and-Detection-Resources]]
 
 ### **Resources**
-* [[Questions/Feedback |Home#resources]]
+* [[Questions/Feedback |Home#questions-or-feedback]]
 
 ### **Data Collection**
 * Ingest Custom Logs via REST API
