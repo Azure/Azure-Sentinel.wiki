@@ -1,4 +1,4 @@
-This page recognizes threat hunters who have made Azure Sentinel customer experiences richer by queries, data connectors, playbooks, workbooks, notebooks via GitHub commits.
+This page recognizes threat hunters who have made Microsoft Sentinel customer experiences richer by queries, data connectors, playbooks, workbooks, notebooks via GitHub commits.
 
 * [JimmyJamCABD](https://github.com/JimmyJamCABD)
 * [Dlo-Bagari](https://github.com/Dlo-Bagari) 
