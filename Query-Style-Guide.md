@@ -839,8 +839,6 @@ where columnName1, columnName2, dynamicTactic, and dynamicSeverity are output fi
     </tbody>
 </table>
 
-___This feature is currently being implemented___
-
 This is the version of this template.
 When customer creates a rule based on a template, sentinel saves the version of the template that this rule was created from. <br>
 Then, if a new version of the template is being published, customers will be notified in the UX that a new version is available. <br>
