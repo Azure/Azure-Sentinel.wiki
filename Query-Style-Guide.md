@@ -545,8 +545,6 @@ eventGroupingSettings:
 
 Mapping is the process of extracting entities from query’s results for later use in features such as the Investigation Graph, Incidents, Bookmarks. 
 
-We now have an old and a new entity mapping method.  During the transition phase, you must still include both.
-
 ### Hunting query prefer to include
 <table>
     </thead>
