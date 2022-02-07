@@ -565,48 +565,7 @@ We now have an old and a new entity mapping method.  During the transition phase
 or
 `| extend timestamp = StartTime`
 
-### Old Entity mapping method 
-<table>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Can be included, not required</td>
-        </tr>
-    </tbody>
-</table>
-
-Only one entity of each type can be extracted (per result entry). The extraction is based on the following:
-
-* timestamp
-    * This is generally TimeGenerated
-* AccountCustomEntity
-    * This is generally the Account, AccountName, UserPrincipalName, UserId property depending on the datatype
-    * When those are not available, you can substitute SID, AADUserId or other strong identifiers
-    * Extracted field is mapped to Account.Name in the standardized Alert Schema
-* HostCustomEntity
-    * This is generally the Host, Computer, System, Device property depending on the datatype
-    * Extracted field is mapped to Host.HostName in the standardized Alert Schema
-* IPCustomEntity
-    * This is generally the IP, IPAddress, ClientIP, RemoteIP, DestinationIP property depending on the datatype
-    * Extracted field is mapped as IP.Address
-* URLCustomEntity
-    * This is generally the URL, URLClicked, RequestURL, Site_Url, csUriQuery property depending on the datatype
-    
-
-At the end of your query, use the following syntax to map the entities for easy Rule creation, example:
-<table>
-    </thead>
-    <tbody>
-        <tr>
-            <td>For non-Summarized - | extend timestamp = TimeGenerated, HostCustomEntity = Computer, AccountCustomEntity = UserPrincipalName, IPCustomEntity = RemoteIP, URLCustomEntity = URL</td>
-        </tr>
-        <tr>
-            <td>For summarized - | extend timestamp = StartTime, HostCustomEntity = Computer, AccountCustomEntity = UserPrincipalName, IPCustomEntity = RemoteIP, URLCustomEntity = URL</td>
-        </tr>
-    </tbody>
-</table>
-
-### New Entity mapping method
+### Entity mapping
 <table>
     </thead>
     <tbody>
