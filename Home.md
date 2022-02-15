@@ -1,5 +1,5 @@
 # Welcome Threat Hunters!
-### Join in the Microsoft SIEM, SOAR & XDR Community!
+### Join in the Microsoft SIEM & XDR Community!
 
 ## What is the Microsoft SIEM and XDR Community?
 This is a unified community for Microsoft SIEM, SOAR and XDR products. This community unifies the Microsoft Sentinel and Microsoft 365 Defender products. 
