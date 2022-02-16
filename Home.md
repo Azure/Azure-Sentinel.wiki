@@ -2,7 +2,7 @@
 ### Join in the Microsoft SIEM & XDR Community!
 
 ## What is the Microsoft SIEM and XDR Community?
-This is a unified community for Microsoft SIEM, SOAR and XDR products. This community unifies the Microsoft Sentinel and Microsoft 365 Defender products. 
+This is a unified community for Microsoft SIEM, SOAR and XDR products. This community integrates the Microsoft Sentinel and Microsoft 365 Defender products. 
 
 [Microsoft Sentinel](https://docs.microsoft.com/azure/sentinel/overview) is a scalable, cloud-native, **security information event management (SIEM)** and **security orchestration automated response (SOAR)** solution. Microsoft Sentinel delivers intelligent security analytics and threat intelligence across the enterprise, providing a single solution for alert detection, threat visibility, proactive hunting, and threat response. 
 Microsoft Sentinel provides a platform for different data sources to come together. Different types of contributions like hunting, detection and investigation queries, automated workflows, visualizations, and much more can be built to use one or many of these data sources. These contributions enable relevant security insights for automated hunting, alerting, incident tracking, investigations and response experiences in Microsoft Sentinel. 
@@ -10,6 +10,9 @@ Microsoft Sentinel provides a platform for different data sources to come togeth
 [Microsoft 365 Defender](https://docs.microsoft.com/microsoft-365/security/defender/microsoft-365-defender?view=o365-worldwide) is a unified pre- and post-breach enterprise defense suite that natively coordinates detection, prevention, investigation, and response across endpoints, identities, email, and applications to provide integrated protection against sophisticated attacks. Hunting queries can be built to provide value to Microsoft 365 Defender advanced hunting scenarios and can be used for custom detections as well. 
 
 Microsoft SIEM and XDR Community provides a forum for the community members, aka, **Threat Hunters**, to join in and submit these contributions via GitHub Pull Requests or contribution ideas as GitHub Issues. Hunting queries for Microsoft 365 Defender will provide value to both Microsoft 365 Defender and Microsoft Sentinel products, hence a multiple impact for a single contribution. These contributions can be just based on your idea of the value to enterprise your contribution provides or can be from the GitHub open issues list or even enhancements to existing contributions. Refer to the [Get Started](#Get-Started) section to flow in your submissions and [earn points and cool badges](#Threat-Hunters-Leaderboard)! 
+
+## Why unified community?
+Contributing a Microsoft 365 Defender hunting query or a Microsoft Sentinel hunting query for Microsoft 365 Defender benefits both the products. Hence you can get more value out of your contributions with this unified community! If you are a member of both communities, it now easier to contribute to a centralized place. 
 
 ## Threat Hunters Leaderboard
 The [_**Threat Hunters leaderboard**_](https://aka.ms/sentinelgithubleaderboard) is to recognize you for all your valuable contributions to this GitHub repository! Check out the leaderboard for the current top 20 Threat Hunters. 
@@ -28,7 +31,7 @@ In addition to the leaderboard points, we have badges that you can level up to. 
 * The Exclusive badges come out spontaneously and are available for a limited time - Keep an eye out for special Exclusive badges!
 
 ## Get Started
-You can contribute any of the following to enhance Microsoft Sentinel and Microsoft 365 Defender end-to-end customer experiences. Mash up multiple Microsoft Sentinel data sources for enriched experiences.
+You can contribute any of the following to enhance Microsoft Sentinel and Microsoft 365 Defender end-to-end customer experiences. Mash up multiple Microsoft Sentinel data sources for enriched experiences. 
 
 ### What can you contribute and how can you create contributions?
 The table in this section outlines the following information for each contribution type to get started. 
@@ -65,6 +68,7 @@ We value your feedback. Here are some channels to help surface your questions or
 1. General feedback on community, content and contribution process – File a GitHub Issue using [Feature Request template](https://github.com/Azure/Azure-Sentinel/issues/new?assignees=&labels=&template=feature_request.md&title=)
 
 We can connect on these Social Media channels as well:
+
 Unified SIEM-XDR channel 
 * [Twitter](https://twitter.com/MSThreatProtect)
 
