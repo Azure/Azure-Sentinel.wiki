@@ -76,6 +76,7 @@ For Microsoft Sentinel (SIEM and SOAR)
 * [Tech Community Blogs](https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/bg-p/MicrosoftSentinelBlog)
 * [LinkedIn](https://www.linkedin.com/feed/hashtag/azuresentinel/)
 * [Medium](https://medium.com/search?q=Azure%20Sentinel)
+
 For Microsoft 365 Defender (XDR)
 * [Tech Community Blogs](https://techcommunity.microsoft.com/t5/microsoft-365-defender-blog/bg-p/MicrosoftThreatProtectionBlog)
 
