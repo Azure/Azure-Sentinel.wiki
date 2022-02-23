@@ -1,5 +1,5 @@
 ## Goal
-This document aims to create a uniform style for Microsoft Sentinel content provided to and by Microsoft.  We encourage external contributors to follow this same guidance, but this is not enforced.  Microsoft will review and update any query that is pulled into the Microsoft Sentinel UX with the requirements below as needed.
+This document aims to create a uniform style for Microsoft Sentinel and Microsoft 365 Defender content provided to and by Microsoft.  We encourage external contributors to follow this same guidance, but this is not enforced.  Microsoft will review and update any query that is pulled into the Microsoft Sentinel UX with the requirements below as needed. Queries for Microsoft 365 Defender will flow into both Microsoft Sentinel and Microsoft 365 Defender. 
 
 # Detections and Hunting Queries
 ## Format
