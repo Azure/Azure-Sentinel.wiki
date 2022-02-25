@@ -1,4 +1,4 @@
-Have a great idea for a hunting, investigation, detection query that can be shared with the Sentinel Community? Want that to be brought directly into the Azure Sentinel Service for direct customer use?
+Have a great idea for a hunting, investigation, detection query that can be shared with the Sentinel Community? Want that to be brought directly into the Microsoft Sentinel Service and Microsoft 365 Defender for direct customer use?
 
 # Well, let’s get started.
 
