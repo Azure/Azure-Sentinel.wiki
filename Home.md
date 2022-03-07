@@ -30,7 +30,7 @@ In addition to the leaderboard points, we have badges that you can level up to. 
   * Soaring in the Cloud - Microsoft Sentinel [data connector](https://aka.ms/sentinelgithubdataconnectors) master
 * The Exclusive badges come out spontaneously and are available for a limited time - Keep an eye out for special Exclusive badges!
 
-## Get Started
+## Get started now
 You can contribute any of the following to enhance Microsoft Sentinel and Microsoft 365 Defender end-to-end customer experiences. Mash up multiple Microsoft Sentinel data sources for enriched experiences. 
 
 ### What can you contribute and how can you create contributions?
