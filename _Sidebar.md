@@ -3,7 +3,7 @@
 ###  **[Leaderboard](https://aka.ms/sentinelgithubleaderboard)**
 * [[Scores and Badges  | Home#threat-hunters-leaderboard]]
 
-### **[Get Started](https://github.com/Azure/Azure-Sentinel/wiki#get-started)**  
+### **[Get Started](Home#get-started)**  
 * [[Develop |Home#what-can-you-contribute-and-how-can-you-create-contributions]]
 * [[Test |Home#test-your-contribution]]
 * [[Submit |Home#submit-your-contribution]]
