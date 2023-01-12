@@ -117,7 +117,7 @@ Details the purpose of the query and any references such as EventID explanations
 </table>
 
 The level of impact on a target environment caused by the activity the analytic is triggered on should it be a true positive.
-* **Informational:** The incident may not represen a security threat directly but may be of interest for follow up investigation, or to add context or situational awareness to an analyst.
+* **Informational:** The incident may not represent a security threat directly but may be of interest for follow up investigation, or to add context or situational awareness to an analyst.
 * **Low:** Immediate impact is minimal, and a threat actor would need to conduct multiple steps before achieving impact on an environment.
 * **Medium:** The threat actor could perform some impact on the environment with this activity, but it would be limited in scope or require additional activity.
 * **High:** The activity identified provides the threat actor with wide ranging access to conduct actions on the environment or is triggered by impact on the environment.
