@@ -1,6 +1,12 @@
 # Welcome Threat Hunters!
 ### Join in the Microsoft SIEM & XDR Community!
 
+_Note: For consistent discovery of OOTB content in-product and on the repo, the OOTB content centralization changes have been extended to the Microsoft Sentinel GitHub repo:_  
+* _All OOTB content packaged from content hub solutions is now stored in the GitHub repo's [Solutions folder](https://github.com/Azure/Azure-Sentinel/tree/master/Solutions)._  
+* _All standalone OOTB content items will remain in their respective locations._  
+
+_[Learn more about Microsoft sentinel OOTB Content Centralization changes](https://learn.microsoft.com/azure/sentinel/sentinel-content-centralize)_
+
 ## What is the Microsoft SIEM and XDR Community?
 This is a unified community for Microsoft SIEM, SOAR and XDR products. This community integrates the Microsoft Sentinel and Microsoft 365 Defender products. [Learn more](https://www.microsoft.com/security/business/threat-protection) about the Microsoft SIEM and XDR threat protection story. 
 
