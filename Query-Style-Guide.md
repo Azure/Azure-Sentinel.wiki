@@ -769,9 +769,10 @@ customDetails:
 
 Alert Details allow analytic rules to have dynamic values for the Displayed name, Description, Tactics and Severity properties of the alert. By using dynamic alert details, the same rule can generate different incidents, for example with different severity. Also, the information displayed to the analyst can include variable information such as relevant entity names to help the analyst understand the incident faster.
 
-Note the limit on size and number of placeholders for alertDisplayNameFormat and alertDescriptionFormat.
-
-Note that the column name that appears in the curly braces must match the expected column name exactly (without leading or trailing whitespace). For example, {{columnName}} and not {{ columnName }}.
+Note the limit on size and number of placeholders for alertDisplayNameFormat and alertDescriptionFormat:
+* There can be no more than 3 parameters included in a Name or Description.
+* The Name length cannot exceed 256 characters, and the Description cannot exceed 5000.
+* The column name that appears in the curly braces must match the expected column name exactly (without leading or trailing whitespace). For example, {{columnName}} and not {{ columnName }}.
 
 The schema for Dynamic Alert Details:
 ```yaml
