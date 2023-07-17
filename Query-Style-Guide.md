@@ -30,7 +30,7 @@ This is a standard GUID. You can generate from just about any development tool, 
 </table>
 
 This specifies the kind of detection. Accepted values are:
-* "scheduled" - requires defining additional properties listed below (queryFrequency, querPeriod, triggerThreshold, triggerOperator)
+* "scheduled" - requires defining additional properties listed below (queryFrequency, queryPeriod, triggerThreshold, triggerOperator)
 * "NRT" - Near Real Time
   
 ## name
