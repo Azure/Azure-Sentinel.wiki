@@ -92,6 +92,7 @@ Details the purpose of the query and any references such as EventID explanations
 * Do **NOT** Describe the Data source (connector or datatype). 
 * Do **NOT** provide a Technical explanation for the query language used. 
 * Standard English capitalization for description section.
+* 'Description' for 'Hunting Query' should **NOT** exceed more than 255 characters.
 <table>
     </thead>
     <tbody>
