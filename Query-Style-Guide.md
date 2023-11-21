@@ -88,11 +88,11 @@ A short name of the detection in the form of a label.  This should include what 
 Details the purpose of the query and any references such as EventID explanations or URL references. Note that you can use alertDetailsOverride to provide a dynamic description that will make it easier for analysts to understand the alert.
 * Starts with - "This query searches for" or "Identifies"
 * Is not a copy of the name field, it needs to be more descriptive.
+* 'Description' for 'Hunting Query' should **NOT** exceed 255 characters.
 * Should attempt to be a max of 5 sentences.
 * Do **NOT** Describe the Data source (connector or datatype). 
 * Do **NOT** provide a Technical explanation for the query language used. 
 * Standard English capitalization for description section.
-* 'Description' for 'Hunting Query' should **NOT** exceed more than 255 characters.
 <table>
     </thead>
     <tbody>
