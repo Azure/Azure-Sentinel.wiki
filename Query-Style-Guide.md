@@ -446,9 +446,9 @@ If the AlertTriggerOperator is set to Greater Than and the AlertTriggerThreshold
 
 Relevant [MITRE Tactics](https://attack.mitre.org/versions/v11/matrices/enterprise/). Note that you can use alertDetailsOverride to provide a dynamic tactic that will depend on the actual outcome of the query.
 * **ATT&CK Framework v13** Supported
-* Tactics and Technique names **MUST NOT** have any spaces
+* Names **MUST NOT** have any spaces
 * Example – InitialAccess or LateralMovement
-* Sub-techniques are not supported
+
 ## relevantTechniques
 <table>
     </thead>
@@ -460,9 +460,10 @@ Relevant [MITRE Tactics](https://attack.mitre.org/versions/v11/matrices/enterpri
 </table>
 
 Relevant [MITRE Techniques](https://attack.mitre.org/versions/v11/matrices/enterprise/) ID 
-* **ATT&CK Framework v11** Supported
+* **ATT&CK Framework v13** Supported
 * **MUST** match MITRE Tactics
 * Example: T1100 or T1120
+* Sub-techniques are not supported
 
 ## query
 <table>
