@@ -594,7 +594,7 @@ entityMappings:
       - identifier: <V3PropertyName>
         columnName: <ColumnName>
       - identifier: ... # Up to 3 identifiers
-  - entityType: ... # Up to 5 entity mappings
+  - entityType: ... # Up to 10 entity mappings
 ```
 
 #### An example of new entity mapping definition
@@ -619,7 +619,7 @@ entityMappings:
 ```
 
 #### Limitations and Rules
-- Up to 5 entity mappings can be defined per template.
+- Up to 10 entity mappings can be defined per template.
 - Up to 3 field mappings (i.e. identifiers) can be defined per entity mapping.
 - The ```entityType``` **MUST** match one of the following (case sensitive):
   - Account
