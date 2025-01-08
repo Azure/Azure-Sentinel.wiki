@@ -725,6 +725,23 @@ entityMappings:
 
 A list of all the entity types in Azure Sentinel and their identifiers can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/entities-reference). More info on entities in Azure Sentinel can be found [here](https://docs.microsoft.com/en-us/azure/sentinel/entities-in-azure-sentinel).
 
+## sentinelEntitiesMappings
+<table>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Optional</td>
+        </tr>
+    </tbody>
+</table>
+
+If there is a requirement to include all the entities, a list of the entities identified in the alert. This list is the entities column from the [SecurityAlert schema](https://learn.microsoft.com/en-us/azure/sentinel/entities-reference#sentinel-entities).
+
+```yaml
+sentinelEntitiesMappings:
+  - columnName: Entities
+```
+
 ## customDetails
 <table>
     </thead>
@@ -800,7 +817,7 @@ where columnName1, columnName2, dynamicTactic, and dynamicSeverity are output fi
     </thead>
     <tbody>
         <tr>
-            <td>Required for Detections only</td>
+            <td>Required for Detections and recommended for Hunting Queries</td>
         </tr>
     </tbody>
 </table>
