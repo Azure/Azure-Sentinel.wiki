@@ -459,9 +459,9 @@ Relevant [MITRE Tactics](https://attack.mitre.org/versions/v11/matrices/enterpri
     </tbody>
 </table>
 
-Relevant [MITRE Techniques](https://attack.mitre.org/versions/v11/matrices/enterprise/) ID 
-* **ATT&CK Framework v13** Supported
-* **MUST** match MITRE Tactics
+Relevant [MITRE Techniques](https://attack.mitre.org/versions/v16/matrices/enterprise/) ID 
+* **ATT&CK Framework v16** Supported
+* **MUST** match MITRE ATT&CK Techniques or Sub-techniques
 * Example: T1100 or T1120 or T1595.003
 
 ## query
